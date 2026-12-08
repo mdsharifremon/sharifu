@@ -53,12 +53,6 @@
 .sh-hero__card .sh-assess { margin-left: auto; }
 @media (max-width: 60rem) { .sh-hero__card .sh-assess { margin-left: 0; } }
 
-/* ---------- proof numbers ---------- */
-.sh-proof { border-block: 1px solid var(--wp--preset--color--line); }
-.sh-proof .sh-proof__grid { gap: 1.5rem; padding-block: 2.5rem; }
-.sh-proof__grid > * > * { margin: 0; }
-.sh-proof__label { font-size: .93rem; color: var(--wp--preset--color--soft); }
-@media (max-width: 48rem) { .sh-proof .sh-proof__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* ---------- work: one colour per case ---------- */
 .sh-cases { display: grid; gap: 1.5rem; }
@@ -212,17 +206,6 @@
 @media (hover: none) { .wp-block-cover.is-style-portrait .wp-block-cover__image-background { filter: none; } }
 @media (prefers-reduced-motion: reduce) { .wp-block-cover.is-style-portrait .wp-block-cover__image-background { transition: none; } }
 
-/* ---------- FAQ (core accordion) ---------- */
-.sh-faq .sh-faq__title { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
-.sh-faq .wp-block-accordion { margin: 0; }
-.sh-faq .wp-block-accordion-item { margin: 0; border-bottom: 1px solid var(--wp--preset--color--line); }
-.sh-faq .wp-block-accordion-heading { margin: 0; font: 700 1.15rem/1.4 var(--wp--preset--font-family--heading); letter-spacing: 0; color: var(--wp--preset--color--primary); }
-.sh-faq .wp-block-accordion-heading__toggle { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; padding: 1.3rem 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
-.sh-faq .wp-block-accordion-heading__toggle:hover .wp-block-accordion-heading__toggle-title { text-decoration: none; }
-.sh-faq .wp-block-accordion-heading__toggle-icon { flex: none; font-size: 1.6rem; line-height: 1; color: var(--wp--preset--color--accent); }
-.sh-faq .wp-block-accordion-panel > * { margin: 0; }
-.sh-faq .wp-block-accordion-panel p { padding-bottom: 1.4rem; color: var(--wp--preset--color--soft); }
-
 /* ---------- final call ---------- */
 .sh-start { background: radial-gradient(60rem 34rem at 50% 45%, rgb(36 80 230 / .38), transparent 70%), var(--wp--preset--color--deep) !important; border-bottom: 1px solid rgb(255 255 255 / .12); }
 .sh-start > * { margin-block: 0; }
@@ -240,8 +223,8 @@
 .sh-hero__title .sh-line > span { display: block; }
 
 /* Fundamentals: steps wait dimmed until the line reaches them. */
-.sh-path.is-animated .sh-step__body { opacity: .28; transition: opacity .6s; }
-.sh-path.is-animated .sh-step__node { border-color: #B9C6F0; transition: background-color .5s, color .5s, border-color .5s; }
+.sh-path.is-animated .sh-step__body { opacity: .28; transition: opacity .7s cubic-bezier(.25, .46, .45, .94); }
+.sh-path.is-animated .sh-step__node { transition: background-color .6s cubic-bezier(.25, .46, .45, .94), color .6s cubic-bezier(.25, .46, .45, .94), border-color .6s cubic-bezier(.25, .46, .45, .94); }
 .sh-path.is-animated .is-lit .sh-step__body { opacity: 1; }
 .sh-path.is-animated .is-lit .sh-step__node { background: var(--wp--preset--color--primary); border-color: var(--wp--preset--color--primary); color: #fff; }
 
@@ -273,7 +256,88 @@
 /* Footer wordmark rise needs a clipped footer. */
 .has-motion .site-footer { overflow: hidden; }
 
-/* FAQ answers ease in when opened (CSS only). */
-.sh-faq .wp-block-accordion-panel:not([hidden]) { transition: opacity .35s ease, translate .35s cubic-bezier(.22, 1, .36, 1); }
-@starting-style { .sh-faq .wp-block-accordion-panel:not([hidden]) { opacity: 0; translate: 0 -.5rem; } }
-@media (prefers-reduced-motion: reduce) { .sh-faq .wp-block-accordion-panel:not([hidden]) { transition: none; } }
+/* ---------- proof: white stat cards (ConvyLab stats, Sharif's screenshot) ---------- */
+.sh-proof .sh-proof__grid { gap: clamp(1rem, 2.5vw, 2.5rem); padding-block: clamp(3rem, 6vw, 5rem); }
+.sh-proof__grid > * { padding: clamp(1.75rem, 4vw, 3.5rem) clamp(1.25rem, 3vw, 2.5rem); border-radius: 1.25rem; background: #fff; box-shadow: 0 2px .375rem rgb(11 27 69 / .05), 0 1.75rem 4rem -1.5rem rgb(11 27 69 / .22); }
+.sh-proof__grid > * > * { margin: 0; }
+.sh-proof .is-style-counter { font-size: clamp(2.6rem, 5vw, 4.75rem); line-height: 1; }
+.sh-proof .is-style-counter strong { font-size: .7em; font-weight: 700; color: var(--wp--preset--color--accent); }
+.sh-proof__label { margin-top: 1.25rem !important; font-size: clamp(.95rem, 1.2vw, 1.1rem); font-weight: 500; line-height: 1.4; color: var(--wp--preset--color--ink); }
+@media (max-width: 48rem) { .sh-proof .sh-proof__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 30rem) { .sh-proof .sh-proof__grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- the standard (ConvyLab "The standard", Sharifu copy) ---------- */
+.sh-std { padding-block: clamp(6rem, 11vw, 9rem) clamp(6.5rem, 12vw, 10rem); }
+.sh-std .is-style-eyebrow { margin: 0 0 1.75rem; color: var(--wp--preset--color--sky); }
+.sh-std .sh-std__head { gap: 1.25rem 3rem; margin: 0 0 clamp(3rem, 6vw, 5rem); }
+.sh-std h2 { margin: 0; max-width: 16ch; font-size: clamp(2.2rem, 4.2vw, 4rem); line-height: 1.05; letter-spacing: -.02em; }
+.sh-std__intro { margin: 0; max-width: 22rem; font-size: 1.125rem; line-height: 1.55; color: var(--wp--preset--color--on-deep); }
+.sh-std .sh-std__list { margin: 0; }
+.sh-std__row { position: relative; display: grid; grid-template-columns: 5rem 1.1fr 1fr; align-items: center; gap: 2rem; margin: 0 !important; padding-block: 3.25rem; }
+.sh-std__row > * { margin: 0 !important; }
+/* the hairline above each row draws from the left as the row arrives (--draw set by motion.js) */
+.sh-std__row::before { content: ""; position: absolute; inset: 0 0 auto; height: 1px; background: rgb(255 255 255 / .72); transform: scaleX(var(--draw, 1)); transform-origin: left; }
+.sh-std__row:last-child::after { content: ""; position: absolute; inset: auto 0 0; height: 1px; background: rgb(255 255 255 / .22); }
+.sh-std__icon img { display: block; width: 3rem !important; height: 3rem !important; filter: brightness(0) invert(1); }
+.sh-sec.sh-std h3 { font-size: clamp(1.9rem, 3.4vw, 3.25rem); line-height: 1.05; letter-spacing: -.01em; }
+.sh-std__row p { max-width: 28rem; font-size: 1.125rem; line-height: 1.55; color: var(--wp--preset--color--on-deep); }
+@media (max-width: 56.25rem) {
+	.sh-std .sh-std__head { flex-direction: column; align-items: flex-start; }
+	.sh-std__row { grid-template-columns: 3rem 1fr; gap: .75rem 1rem; padding-block: 2.25rem; align-items: start; }
+	.sh-std__row p { grid-column: 2; }
+	.sh-std__icon img { width: 2.25rem !important; height: 2.25rem !important; margin-top: .2rem; }
+}
+
+/* ---------- FAQ (core accordion, ConvyLab "Common questions" layout) ---------- */
+.sh-faq { background: #fff; }
+.sh-faq .sh-faq__inner { display: grid; grid-template-columns: 1fr 1.6fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: start; }
+.sh-faq__head { position: sticky; top: calc(var(--wp-admin--admin-bar--height, 0px) + 6.5rem); }
+.sh-faq__head > * { margin: 0; }
+.sh-faq__head .is-style-eyebrow { margin-bottom: 1.75rem; }
+.sh-faq .sh-faq__title { max-width: 12ch; font-size: clamp(2.2rem, 3.6vw, 3.25rem); line-height: 1.05; letter-spacing: -.02em; }
+.sh-faq .wp-block-accordion { margin: 0; border-top: 1px solid var(--wp--preset--color--line); }
+.sh-faq .wp-block-accordion-item { margin: 0; border-bottom: 1px solid var(--wp--preset--color--line); }
+.sh-faq .wp-block-accordion-heading { margin: 0; font: 700 clamp(1.2rem, 1.8vw, 1.625rem)/1.2 var(--wp--preset--font-family--heading); letter-spacing: 0; color: var(--wp--preset--color--primary); }
+.sh-faq .wp-block-accordion-heading__toggle { display: flex; justify-content: space-between; align-items: center; gap: 2rem; width: 100%; padding: 1.75rem 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; transition: color .4s; }
+.sh-faq .wp-block-accordion-heading__toggle:is(:hover, :focus-visible, [aria-expanded="true"]) { color: var(--wp--preset--color--accent); }
+.sh-faq .wp-block-accordion-heading__toggle:hover .wp-block-accordion-heading__toggle-title { text-decoration: none; }
+/* a plus that turns into a minus */
+.sh-faq .wp-block-accordion-heading__toggle-icon { position: relative; flex: none; transform: none !important; width: 1.5rem; height: 1.5rem; font-size: 0; color: currentColor; }
+.sh-faq .wp-block-accordion-heading__toggle-icon::before,
+.sh-faq .wp-block-accordion-heading__toggle-icon::after { content: ""; position: absolute; inset: 50% 0 auto; height: 2px; margin-top: -1px; background: currentColor; transition: transform .6s cubic-bezier(.16, 1, .3, 1); }
+.sh-faq .wp-block-accordion-heading__toggle-icon::after { transform: rotate(90deg); }
+.sh-faq [aria-expanded="true"] .wp-block-accordion-heading__toggle-icon::after { transform: rotate(0deg); }
+.sh-faq .wp-block-accordion-panel { overflow: hidden; }
+.sh-faq .wp-block-accordion-panel > * { margin: 0; }
+.sh-faq .wp-block-accordion-panel p { max-width: 36rem; padding: 0 3.5rem 2rem 0; font-size: 1.125rem; line-height: 1.6; color: var(--wp--preset--color--soft); }
+@media (max-width: 56.25rem) {
+	.sh-faq .sh-faq__inner { grid-template-columns: minmax(0, 1fr); }
+	.sh-faq__head { position: static; }
+	.sh-faq .wp-block-accordion-heading__toggle { gap: 1.25rem; padding: 1.4rem 0; }
+	.sh-faq .wp-block-accordion-panel p { padding-right: 0; font-size: 1.05rem; }
+}
+
+/* ---------- phones: content centred (Sharif's ask) ----------
+   Headings, intros, eyebrows, buttons and cards centre. Kept left on purpose:
+   the 5 fundamentals (the line runs down the left), check lists, FAQ questions
+   and answers, and the comparison table, because ragged centred lines are hard to scan. */
+@media (max-width: 48rem) {
+	.sh-hero, .sh-sec, .sh-proof { text-align: center; }
+	.sh-head > *, .sh-lead, .sh-terms, .sh-hero .sh-lead, .sh-assure { margin-inline: auto !important; }
+	.sh-sec h2, .sh-hero h1 { margin-inline: auto; }
+	:is(.sh-hero, .sh-sec) :is(.wp-block-buttons, .sh-actions, .sh-hero__tag) { justify-content: center; }
+	.sh-hero .sh-assess { margin-inline: auto; text-align: left; }
+	.sh-path, .sh-faq .wp-block-accordion, .sh-vs .wp-block-table, .is-style-checks, .sh-case__body { text-align: left; }
+	.is-style-checks { display: inline-block; }
+	.is-style-card > .is-style-checks { align-self: center; }
+	.sh-std .sh-std__head { align-items: center; }
+	.sh-std__row { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 1rem; }
+	.sh-std__row p { grid-column: auto; }
+	.sh-std__row::before { transform-origin: center; }
+	.sh-faq .sh-faq__title { margin-inline: auto; }
+	.sh-offer .sh-price { text-align: center; }
+	.sh-offer .wp-block-buttons { justify-content: center; }
+	.sh-how__list { gap: 2.5rem; }
+	.sh-how__step { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: .5rem; }
+	.sh-how__step p:not(.sh-how__num) { margin-inline: auto; }
+}

@@ -7,11 +7,11 @@
  * Inserter: yes
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"sh-proof","backgroundColor":"white","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-proof has-white-background-color has-background"><!-- wp:group {"className":"sh-proof__grid","layout":{"type":"grid","columnCount":4,"minimumColumnWidth":null}} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-proof","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-proof"><!-- wp:group {"className":"sh-proof__grid","layout":{"type":"grid","columnCount":4,"minimumColumnWidth":null}} -->
 <div class="wp-block-group sh-proof__grid"><!-- wp:group {"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-counter"} -->
-<p class="is-style-counter">50+</p>
+<p class="is-style-counter">50<strong>+</strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"sh-proof__label"} -->

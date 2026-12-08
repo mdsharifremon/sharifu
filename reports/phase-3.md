@@ -66,3 +66,12 @@ To change which button docks, add the class `sh-dock-trigger` to any Button bloc
 4. `04-how-pinned.jpg`
 5. `05-form-panel-open.jpg`
 6. `06-phone-docked-icon.jpg`
+
+## Follow-up: ConvyLab details (after Sharif's review)
+
+- **Our approach line:** one segment per gap now, each drawn as you scroll from one number to the next (scrubbed, like ConvyLab). A step lights up only when its segment reaches it. `path-steps.js` builds the segments, `motion.js` drives them.
+- **FAQ:** ConvyLab layout. Sticky heading on the left ("Common questions" / "Before you write"), questions on the right, plus that turns into a minus, accent colour on hover and when open, smooth open and close height. One answer open at a time (core accordion "autoclose"). Still the core Accordion block, so it stays editable.
+- **The standard (new section, after the 5 fundamentals):** dark section with 4 rows. Each row's line draws and the row brightens as you scroll. Copy rewritten for Sharifu from facts already on the page: check all 5 first, fixed price in writing, plain English, safe while we work. Pattern `sharifu/standard`. New icon `assets/icons/shield.svg`.
+- **Stat cards:** white cards with shadow as in the screenshot, accent "+" after 50. Numbers stay Sharifu's own (50+, 99, 92, 0). The counter now changes only the digits, so the "+" keeps its colour.
+- **Phones:** headings, intros, eyebrows, buttons, cards, prices, stats and steps are centred. Kept left on purpose: the 5 fundamentals (the line runs down the left), check lists inside cards, FAQ questions and answers, the comparison table. Gaps checked at 390px, no sideways scroll.
+- Editor: 0 invalid blocks. Patterns re-exported from the page.

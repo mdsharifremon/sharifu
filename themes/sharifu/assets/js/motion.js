@@ -103,37 +103,84 @@
 	}
 
 	/* ---------- counters: read the number that is on the page ---------- */
+	// Only the first text node (the digits) changes, so a bold "+" after it keeps its style.
 	$$( '.is-style-counter' ).forEach( function ( el ) {
-		var m = el.textContent.trim().match( /^(\d[\d,]*)(.*)$/ );
-		var end = m ? parseInt( m[ 1 ].replace( /,/g, '' ), 10 ) : 0;
+		var node = el.firstChild;
+		var m = node && node.nodeType === 3 ? node.textContent.match( /^(\s*)(\d[\d,]*)(.*)$/ ) : null;
+		var end = m ? parseInt( m[ 2 ].replace( /,/g, '' ), 10 ) : 0;
 		if ( ! end ) {
 			return;
 		}
-		el.setAttribute( 'aria-label', el.textContent.trim() );
 		var obj = { v: 0 };
 		gsap.to( obj, {
 			v: end, duration: 1.6, ease: 'power2.out',
 			scrollTrigger: { trigger: el, start: 'top 90%', once: true },
-			onUpdate: function () { el.textContent = Math.round( obj.v ).toLocaleString( 'en-US' ) + m[ 2 ]; }
+			onUpdate: function () { node.textContent = m[ 1 ] + Math.round( obj.v ).toLocaleString( 'en-US' ) + m[ 3 ]; }
 		} );
 	} );
 
-	/* ---------- 5 fundamentals: the line draws, steps light up ---------- */
+	/* ---------- the standard: each row lights up and its line draws as you read down ---------- */
+	$$( '.sh-std__row' ).forEach( function ( row ) {
+		var range = { trigger: row, start: 'top 88%', end: 'top 52%', scrub: true };
+		gsap.fromTo( row.children, { opacity: 0.22 }, { opacity: 1, ease: 'none', scrollTrigger: range } );
+		gsap.fromTo( row, { '--draw': 0 }, { '--draw': 1, ease: 'none', scrollTrigger: range } );
+	} );
+
+	/* ---------- FAQ: answers open and close with a smooth height (core accordion) ----------
+	   Core toggles the panel's hidden attribute; we animate the height around that. */
+	$$( '.sh-faq .wp-block-accordion-panel' ).forEach( function ( panel ) {
+		var last = 0;
+		new MutationObserver( function () {
+			if ( panel.hasAttribute( 'hidden' ) ) {
+				// Keep it painted while it closes, then let core's hidden take over.
+				gsap.fromTo( panel, { height: last || panel.scrollHeight, contentVisibility: 'visible' }, { height: 0, duration: 0.7, ease: 'expo.out', overwrite: true, clearProps: 'height,contentVisibility' } );
+			} else {
+				gsap.fromTo( panel, { height: 0 }, { height: 'auto', duration: 0.8, ease: 'expo.out', overwrite: true, onComplete: function () { last = panel.offsetHeight; }, clearProps: 'height' } );
+				last = panel.scrollHeight;
+			}
+		} ).observe( panel, { attributes: true, attributeFilter: [ 'hidden' ] } );
+	} );
+
+	/* ---------- 5 fundamentals: ConvyLab "Our approach" ----------
+	   One segment per gap draws as you scroll from one number to the next (scrub).
+	   When a segment reaches its number, that step lights up. One movement at a time. */
 	$$( '.sh-path' ).forEach( function ( wrap ) {
 		var steps = $$( '.is-style-path-step', wrap );
-		var draw = $( '.sh-path__draw', wrap );
-		if ( steps.length < 2 || ! draw ) {
+		if ( steps.length < 2 ) {
 			return;
 		}
 		wrap.classList.add( 'is-animated' );
-		gsap.fromTo( draw, { strokeDashoffset: 1 }, {
-			strokeDashoffset: 0, ease: 'none',
-			scrollTrigger: { trigger: $( '.sh-step__node', steps[ 0 ] ), start: 'center 62%', endTrigger: $( '.sh-step__node', steps[ steps.length - 1 ] ), end: 'center 62%', scrub: 0.6, invalidateOnRefresh: true }
-		} );
-		steps.forEach( function ( step ) {
-			ST.create( { trigger: $( '.sh-step__node', step ), start: 'center 64%', end: 'max', toggleClass: { targets: step, className: 'is-lit' } } );
-		} );
-		wrap.addEventListener( 'sh-path:layout', function () { ST.refresh(); } );
+		var lit = [];
+		var triggers = [];
+		function light( i, on ) {
+			if ( lit[ i ] !== on ) {
+				lit[ i ] = on;
+				steps[ i ].classList.toggle( 'is-lit', on );
+			}
+		}
+		function bind() {
+			triggers.forEach( function ( t ) { t.kill(); } );
+			triggers = [];
+			$$( '.sh-path__draw', wrap ).forEach( function ( line, i ) {
+				if ( ! steps[ i + 1 ] ) {
+					return;
+				}
+				triggers.push( ST.create( {
+					trigger: $( '.sh-step__node', steps[ i ] ), start: 'center 62%',
+					endTrigger: $( '.sh-step__node', steps[ i + 1 ] ), end: 'center 62%',
+					scrub: 0.6,
+					animation: gsap.fromTo( line, { strokeDashoffset: 1 }, { strokeDashoffset: 0, ease: 'none' } ),
+					onUpdate: function ( self ) { light( i + 1, self.progress > 0.97 ); }
+				} ) );
+			} );
+			triggers.push( ST.create( {
+				trigger: steps[ 0 ], start: 'top 75%',
+				onEnter: function () { light( 0, true ); },
+				onLeaveBack: function () { light( 0, false ); }
+			} ) );
+		}
+		bind();
+		wrap.addEventListener( 'sh-path:layout', function () { bind(); ST.refresh(); } );
 	} );
 
 	/* ---------- how: pinned steps on desktop ---------- */

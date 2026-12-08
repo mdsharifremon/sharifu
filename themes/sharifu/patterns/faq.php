@@ -7,12 +7,19 @@
  * Inserter: yes
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-faq","layout":{"type":"constrained","contentSize":"52rem"},"anchor":"faq"} -->
-<section class="wp-block-group alignfull sh-sec sh-faq" id="faq"><!-- wp:heading {"className":"sh-faq__title"} -->
-<h2 class="wp-block-heading sh-faq__title">Before you write</h2>
-<!-- /wp:heading -->
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-faq","layout":{"type":"constrained"},"anchor":"faq"} -->
+<section class="wp-block-group alignfull sh-sec sh-faq" id="faq"><!-- wp:group {"className":"sh-faq__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__inner"><!-- wp:group {"className":"sh-faq__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Common questions</p>
+<!-- /wp:paragraph -->
 
-<!-- wp:accordion -->
+<!-- wp:heading {"className":"sh-faq__title"} -->
+<h2 class="wp-block-heading sh-faq__title">Before you write</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:accordion {"autoclose":true} -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
 <h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">I do not sell online. Is this for me?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
@@ -84,5 +91,6 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item --></div>
-<!-- /wp:accordion --></section>
+<!-- /wp:accordion --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->

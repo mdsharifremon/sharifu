@@ -13,6 +13,7 @@
 <!-- wp:pattern {"slug":"sharifu/proof"} /-->
 <!-- wp:pattern {"slug":"sharifu/work"} /-->
 <!-- wp:pattern {"slug":"sharifu/fundamentals"} /-->
+<!-- wp:pattern {"slug":"sharifu/standard"} /-->
 <!-- wp:pattern {"slug":"sharifu/services"} /-->
 <!-- wp:pattern {"slug":"sharifu/how"} /-->
 <!-- wp:pattern {"slug":"sharifu/comparison"} /-->
