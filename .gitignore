@@ -1,0 +1,7 @@
+local-credentials.txt
+.env
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+reports/*.tmp
