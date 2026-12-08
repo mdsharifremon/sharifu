@@ -168,14 +168,13 @@
 .sh-check .sh-quick { background: var(--wp--preset--color--paper); box-shadow: none; border: 1px solid var(--wp--preset--color--line); }
 
 /* ---------- agencies ---------- */
-.sh-sec.sh-agency { padding-top: 0; }
+.sh-sec.sh-agency { padding-top: var(--wp--preset--spacing--80); padding-bottom: var(--wp--preset--spacing--20); }
 .sh-agency__card { padding: clamp(1.5rem, 4vw, 3.5rem); border: 1px solid var(--wp--preset--color--line); border-radius: 2rem; }
 .sh-agency__card > .wp-block-columns { gap: 2.5rem; margin: 0; }
 .sh-agency__card p { max-width: 34rem; margin-top: 1.1rem; }
 .sh-agency__card .wp-block-buttons { margin-top: 1.75rem; }
 .sh-agency .is-style-lines li { padding-block: .85rem; border-top: 0; border-bottom: 1px solid var(--wp--preset--color--line); color: var(--wp--preset--color--primary); }
 @media (max-width: 48rem) {
-	.sh-sec.sh-agency { padding-bottom: 5rem; }
 	.sh-agency__card > .wp-block-columns { flex-wrap: wrap !important; }
 	.sh-agency__card > .wp-block-columns > .wp-block-column { flex-basis: 100% !important; }
 }
