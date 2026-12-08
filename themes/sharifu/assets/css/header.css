@@ -97,7 +97,7 @@ header.wp-block-template-part:has(.site-header) { position: sticky; top: var(--w
 
 	/* The dim layer. Kept in place while closing so the exit can animate (display transitions discretely). */
 	.site-nav .wp-block-navigation__responsive-container {
-		top: calc(var(--wp-admin--admin-bar--height, 0px) + 5rem);
+		top: var(--sh-bar-bottom, calc(var(--wp-admin--admin-bar--height, 0px) + 5rem));
 		padding: 0 !important;
 		overflow: hidden;
 		background: rgb(8 18 50 / .38) !important;
@@ -117,7 +117,7 @@ header.wp-block-template-part:has(.site-header) { position: sticky; top: var(--w
 		width: 100%;
 		box-sizing: border-box;
 		overflow-x: hidden;
-		max-height: calc(100dvh - 6rem - var(--wp-admin--admin-bar--height, 0px));
+		max-height: calc(100dvh - 1rem - var(--sh-bar-bottom, calc(var(--wp-admin--admin-bar--height, 0px) + 5rem)));
 		overflow-y: auto;
 		overscroll-behavior: contain;
 		padding: .5rem .5rem 1rem !important;
@@ -199,3 +199,6 @@ header.wp-block-template-part:has(.site-header) { position: sticky; top: var(--w
 	.site-nav .wp-block-navigation__responsive-container-open::before,
 	.site-nav .wp-block-navigation__responsive-container-open::after { transition-duration: .01ms !important; transition-delay: 0s !important; }
 }
+
+/* While the mobile menu is open, the hero/docked contact button stays out of the way. */
+body:has(.site-nav .is-menu-open) .sh-dock-cta:not(.is-open) { visibility: hidden; }
