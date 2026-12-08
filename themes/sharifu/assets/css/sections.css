@@ -232,3 +232,48 @@
 .sh-start__mail { margin-top: 1.5rem !important; }
 .sh-start__mail a { font: 700 1.15rem var(--wp--preset--font-family--heading); color: #fff; }
 .sh-start__form { max-width: 34rem; margin: 2.25rem auto 0 !important; padding: 1.5rem; border: 1px dashed rgb(255 255 255 / .3); border-radius: 1.25rem; color: var(--wp--preset--color--on-deep); }
+
+/* ==========================================================================
+   Motion (assets/js/motion.js). Only applies when the script runs (.has-motion).
+   ========================================================================== */
+.sh-hero__title .sh-line { display: block; overflow: hidden; padding-bottom: .07em; margin-bottom: -.07em; }
+.sh-hero__title .sh-line > span { display: block; }
+
+/* Fundamentals: steps wait dimmed until the line reaches them. */
+.sh-path.is-animated .sh-step__body { opacity: .28; transition: opacity .6s; }
+.sh-path.is-animated .sh-step__node { border-color: #B9C6F0; transition: background-color .5s, color .5s, border-color .5s; }
+.sh-path.is-animated .is-lit .sh-step__body { opacity: 1; }
+.sh-path.is-animated .is-lit .sh-step__node { background: var(--wp--preset--color--primary); border-color: var(--wp--preset--color--primary); color: #fff; }
+
+/* How: pinned on desktop. */
+.sh-how.is-pinned { padding-block: 0; }
+.sh-how__track { height: 340vh; }
+.sh-how__sticky { position: sticky; top: calc(var(--wp-admin--admin-bar--height, 0px) + 5rem); display: flex; flex-direction: column; justify-content: center; height: calc(100vh - 5rem - var(--wp-admin--admin-bar--height, 0px)); }
+.sh-how__sticky > * { margin-block: 0; }
+.sh-how__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.is-pinned .sh-how__list { position: relative; }
+.is-pinned .sh-how__step { cursor: default; }
+.is-pinned .sh-how__step :is(h3, p:not(.sh-how__num)) { transition: opacity .4s; }
+.is-pinned .sh-how__step:not(.is-active) :is(h3, p:not(.sh-how__num)) { opacity: .42; }
+.is-pinned .sh-how__step.is-active .sh-how__num { visibility: hidden; }
+.sh-how__marker { position: absolute; left: 0; top: 0; z-index: 2; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; margin: 0 !important; border-radius: .65rem; background: var(--wp--preset--color--accent); color: #fff; }
+.sh-how__marker i { position: absolute; width: 1.4rem; height: 1.4rem; opacity: 0; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.sh-how__stage { height: min(26rem, 60vh); overflow: hidden; border-radius: 1.25rem; background: var(--wp--preset--color--tint); }
+.sh-how__strip { height: 400%; }
+.sh-how__strip img { display: block; box-sizing: border-box; width: 100%; height: 25%; padding: 1.5rem; object-fit: contain; }
+
+/* Work: cards stack on desktop. */
+.sh-cases.is-stacked { display: block; --off: 3.75rem; }
+.sh-cases.is-stacked > .sh-case { position: sticky; top: calc(var(--wp-admin--admin-bar--height, 0px) + 5.5rem + var(--i) * var(--off)); margin-top: calc(1.5rem - (var(--n) - var(--i)) * var(--off)) !important; margin-bottom: calc((var(--n) - 1 - var(--i)) * var(--off)) !important; transform-origin: 50% 0; }
+.sh-cases.is-stacked > .sh-case:first-child { margin-top: 0 !important; }
+.sh-case::after { content: ""; position: absolute; inset: 0; z-index: 2; background: #000; opacity: var(--veil, 0); pointer-events: none; }
+.sh-cases.is-stacked > .sh-case { --veil: 0; }
+.sh-case { position: relative; }
+
+/* Footer wordmark rise needs a clipped footer. */
+.has-motion .site-footer { overflow: hidden; }
+
+/* FAQ answers ease in when opened (CSS only). */
+.sh-faq .wp-block-accordion-panel:not([hidden]) { transition: opacity .35s ease, translate .35s cubic-bezier(.22, 1, .36, 1); }
+@starting-style { .sh-faq .wp-block-accordion-panel:not([hidden]) { opacity: 0; translate: 0 -.5rem; } }
+@media (prefers-reduced-motion: reduce) { .sh-faq .wp-block-accordion-panel:not([hidden]) { transition: none; } }

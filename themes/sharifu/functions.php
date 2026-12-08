@@ -87,6 +87,27 @@ add_action(
 		wp_enqueue_style( 'sharifu-sections', get_stylesheet_directory_uri() . '/' . $rel, array( 'sharifu-base' ), SHARIFU_THEME_VERSION . '.' . filemtime( get_stylesheet_directory() . '/' . $rel ) );
 		wp_style_add_data( 'sharifu-sections', 'path', get_stylesheet_directory() . '/' . $rel );
 		wp_enqueue_script( 'sharifu-path-steps', get_stylesheet_directory_uri() . '/assets/js/path-steps.js', array(), SHARIFU_THEME_VERSION . '.' . filemtime( get_stylesheet_directory() . '/assets/js/path-steps.js' ), array( 'strategy' => 'defer', 'in_footer' => true ) );
+		// GSAP 3.15.1, self-hosted (see assets/vendor/gsap/README.txt). Front page only, deferred.
+		$gsap = get_stylesheet_directory_uri() . '/assets/vendor/gsap/';
+		$defer = array( 'strategy' => 'defer', 'in_footer' => true );
+		wp_enqueue_script( 'gsap', $gsap . 'gsap.min.js', array(), '3.15.1', $defer );
+		wp_enqueue_script( 'gsap-scrolltrigger', $gsap . 'ScrollTrigger.min.js', array( 'gsap' ), '3.15.1', $defer );
+		wp_enqueue_script( 'gsap-flip', $gsap . 'Flip.min.js', array( 'gsap' ), '3.15.1', $defer );
+		$motion = 'assets/js/motion.js';
+		wp_enqueue_script( 'sharifu-motion', get_stylesheet_directory_uri() . '/' . $motion, array( 'gsap', 'gsap-scrolltrigger', 'sharifu-path-steps' ), SHARIFU_THEME_VERSION . '.' . filemtime( get_stylesheet_directory() . '/' . $motion ), $defer );
+		$icon = static fn( $n ) => get_theme_file_uri( 'assets/icons/' . $n . '.svg' );
+		wp_add_inline_script(
+			'sharifu-motion',
+			'window.sharifuMotion=' . wp_json_encode(
+				array(
+					'icons' => array(
+						'marker' => array_map( $icon, array( 'send', 'search', 'code', 'check' ) ),
+						'stage'  => array_map( $icon, array( 'how-1', 'how-2', 'how-3', 'how-4' ) ),
+					),
+				)
+			) . ';',
+			'before'
+		);
 	}
 );
 

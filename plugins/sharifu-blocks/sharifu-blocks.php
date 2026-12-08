@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Sharifu Blocks
  * Description:       Custom blocks for designs that core blocks cannot build. Reusable on other sites.
- * Version:           0.1.0
+ * Version:           0.2.0
  * Requires at least: 7.1
  * Requires PHP:      8.3
  * Author:            Sharifu
@@ -15,8 +15,10 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SHARIFU_BLOCKS_VERSION', '0.1.0' );
+define( 'SHARIFU_BLOCKS_VERSION', '0.2.0' );
 define( 'SHARIFU_BLOCKS_DIR', plugin_dir_path( __FILE__ ) );
+
+require_once SHARIFU_BLOCKS_DIR . 'includes/form-webhook.php';
 
 /**
  * Register every block in blocks/<name>/block.json.

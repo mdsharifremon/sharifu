@@ -20,9 +20,11 @@
 <p class="has-text-align-center sh-start__mail"><a href="mailto:hello@sharifu.com">hello@sharifu.com</a></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"className":"sh-start__form","layout":{"type":"default"}} -->
-<div class="wp-block-group sh-start__form"><!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center">[FORM: the audit form (Gravity Forms) is added here in Phase 3]</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></section>
+<!-- wp:sharifu/audit-dock -->
+<!-- wp:gravityforms/form {"formId":"1","title":false,"description":false,"ajax":true,"inputPrimaryColor":"#204ce5"} /-->
+
+<!-- wp:paragraph -->
+<p>No passwords. No sales pressure.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:sharifu/audit-dock --></section>
 <!-- /wp:group -->

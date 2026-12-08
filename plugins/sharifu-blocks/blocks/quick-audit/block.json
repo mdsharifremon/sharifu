@@ -2,24 +2,56 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "sharifu/quick-audit",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"title": "Quick audit form",
 	"category": "widgets",
 	"icon": "search",
 	"description": "A short website + email form that hands its values to the main contact form on the page.",
-	"keywords": [ "form", "audit", "lead" ],
+	"keywords": [
+		"form",
+		"audit",
+		"lead"
+	],
 	"textdomain": "sharifu-blocks",
 	"attributes": {
-		"heading": { "type": "string", "default": "Find out which answers are \"no\"." },
-		"urlLabel": { "type": "string", "default": "Website address" },
-		"urlPlaceholder": { "type": "string", "default": "yourbusiness.com" },
-		"emailLabel": { "type": "string", "default": "Your email" },
-		"buttonText": { "type": "string", "default": "Get a free audit" },
-		"note": { "type": "string", "default": "Next, add your name and send. No passwords." },
-		"target": { "type": "string", "default": "#start" }
+		"heading": {
+			"type": "string",
+			"default": "Find out which answers are \"no\"."
+		},
+		"urlLabel": {
+			"type": "string",
+			"default": "Website address"
+		},
+		"urlPlaceholder": {
+			"type": "string",
+			"default": "yourbusiness.com"
+		},
+		"emailLabel": {
+			"type": "string",
+			"default": "Your email"
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Get a free audit"
+		},
+		"note": {
+			"type": "string",
+			"default": "Next, add your name and send. No passwords."
+		},
+		"target": {
+			"type": "string",
+			"default": "#start"
+		}
 	},
-	"supports": { "html": false, "anchor": true, "spacing": { "margin": true } },
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		}
+	},
 	"editorScript": "file:./index.js",
 	"style": "file:./style.css",
-	"render": "file:./render.php"
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
 }

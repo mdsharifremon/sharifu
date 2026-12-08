@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sharifu/audit-dock",
+	"version": "0.2.2",
+	"title": "Contact dock",
+	"category": "design",
+	"icon": "format-chat",
+	"description": "Holds a form. With JavaScript, a chosen button becomes a pill that docks to the corner on scroll and opens the form as a panel. Without JavaScript the form shows in place.",
+	"keywords": [ "form", "contact", "popup", "dock", "floating" ],
+	"textdomain": "sharifu-blocks",
+	"attributes": {
+		"panelTitle": { "type": "string", "default": "Get your free audit." },
+		"buttonText": { "type": "string", "default": "Get a free audit" },
+		"trigger": { "type": "string", "default": ".sh-dock-trigger" },
+		"openHash": { "type": "string", "default": "#start" },
+		"closeLabel": { "type": "string", "default": "Close" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": false,
+		"spacing": { "margin": true }
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

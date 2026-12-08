@@ -12,6 +12,9 @@
 		base.setAttribute( 'class', 'sh-path__base' );
 		var draw = document.createElementNS( NS, 'path' );
 		draw.setAttribute( 'class', 'sh-path__draw' );
+		draw.setAttribute( 'pathLength', '1' );
+		draw.style.strokeDasharray = '1';
+		draw.style.strokeDashoffset = '1';
 		svg.append( base, draw );
 		wrap.append( svg );
 
@@ -32,7 +35,6 @@
 			svg.setAttribute( 'viewBox', '0 0 ' + box.width + ' ' + box.height );
 			base.setAttribute( 'd', d );
 			draw.setAttribute( 'd', d );
-			draw.style.strokeDasharray = draw.style.strokeDashoffset = draw.getTotalLength ? draw.getTotalLength() : 0;
 			wrap.dispatchEvent( new CustomEvent( 'sh-path:layout' ) );
 		}
 

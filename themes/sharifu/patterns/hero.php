@@ -29,8 +29,8 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
-<div class="wp-block-buttons sh-actions"><!-- wp:button {"className":"sh-btn-chat"} -->
-<div class="wp-block-button sh-btn-chat"><a class="wp-block-button__link wp-element-button" href="#start">Get a free audit</a></div>
+<div class="wp-block-buttons sh-actions"><!-- wp:button {"className":"sh-btn-chat sh-dock-trigger"} -->
+<div class="wp-block-button sh-btn-chat sh-dock-trigger"><a class="wp-block-button__link wp-element-button" href="#start">Get a free audit</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
