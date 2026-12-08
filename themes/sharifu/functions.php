@@ -55,3 +55,16 @@ add_action(
 		register_block_style( 'core/button', array( 'name' => 'light', 'label' => __( 'Light', 'sharifu' ) ) );
 	}
 );
+
+/**
+ * Tiny script: tapping the dim area closes the mobile menu. Printed inline (no request).
+ */
+add_action(
+	'wp_footer',
+	static function () {
+		$file = get_stylesheet_directory() . '/assets/js/nav.js';
+		if ( is_readable( $file ) ) {
+			wp_print_inline_script_tag( file_get_contents( $file ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
+		}
+	}
+);

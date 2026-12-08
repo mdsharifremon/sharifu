@@ -36,3 +36,13 @@ Status: done. Waiting for Sharif's review before Phase 2.
 | 390-ours-menu-open.jpg | 390-v5-menu-open.jpg |
 
 Also: 360-ours.jpg, 768-ours-footer.jpg, 1024-ours-dropdown.png, 1920-ours.jpg, editor-footer.jpg.
+
+## Fixes after Sharif's review (mobile menu)
+- **Focus ring**: none on mouse or touch clicks. Keyboard users get a soft, rounded blue ring (accessibility); inside the mobile panel the focused item gets the same tint as hover instead.
+- **Toggle**: "Menu"/"Close" text replaced by a round icon button. Two lines turn into an X while open (CSS, 0.45s). Screen readers hear "Open menu" / "Close menu".
+- **Items**: padding on every item and rounded tint backgrounds on hover, so the highlight no longer starts at the text edge.
+- **Animation**: pure CSS, no extra script weight. The panel unrolls top-down with `clip-path`, the page behind dims, and items slide in one after another; closing plays in reverse. Uses `@starting-style` and `transition-behavior: allow-discrete` (older browsers simply open instantly). Off with reduced motion.
+- **Width**: phones (up to 640px) get a full-width sheet with rounded bottom corners; tablets (641–960px) get a 22rem floating card under the icon, with the page dimmed behind. Tapping the dim area or a link closes it (13-line inline script).
+- Checked at 390, 768, 900 and 1366px; no horizontal scroll; header still 0 invalid blocks in the editor.
+
+Screenshots: fix-390-menu-open.jpg, fix-390-hover.png, fix-390-opening-frame.jpg, fix-768-tablet-card.jpg.
