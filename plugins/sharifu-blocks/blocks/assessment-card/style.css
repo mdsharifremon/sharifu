@@ -1,0 +1,45 @@
+/* Assessment card. Colours come from theme presets with fallbacks, so the block works in any theme. */
+.sh-assess {
+	--sh-primary: var(--wp--preset--color--primary, #0B1B45);
+	--sh-accent: var(--wp--preset--color--accent, #2450E6);
+	--sh-tint: var(--wp--preset--color--tint, #EEF2FE);
+	--sh-line: var(--wp--preset--color--line, #E2E0D8);
+	--sh-soft: var(--wp--preset--color--soft, #4B5576);
+	--sh-ok: var(--wp--preset--color--ok, #0B8F6C);
+	--sh-warn: var(--wp--preset--color--warn, #FFC53D);
+	box-sizing: border-box;
+	margin: 0;
+	width: 100%;
+	max-width: 31rem;
+	padding: 1.1rem 1.25rem;
+	background: #fff;
+	border: 1px solid var(--sh-line);
+	border-radius: 1.75rem;
+	box-shadow: 0 2rem 4rem rgb(11 27 69 / .12);
+}
+.sh-assess *, .sh-assess *::before, .sh-assess *::after { box-sizing: border-box; }
+.sh-assess__bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; padding-bottom: 1rem; border-bottom: 1px solid var(--sh-line); }
+.sh-assess__bar b { font-family: var(--wp--preset--font-family--heading, inherit); color: var(--sh-primary); }
+.sh-assess__switch { display: inline-flex; background: var(--sh-tint); border-radius: .75rem; padding: .25rem; }
+.sh-assess__switch button { border: 0; background: none; border-radius: .55rem; padding: .4rem .8rem; min-height: 2.2rem; font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; color: var(--sh-primary); }
+.sh-assess__switch button[aria-pressed="true"] { background: var(--sh-primary); color: #fff; }
+.sh-assess__item { display: grid; grid-template-columns: 2rem 1fr auto; column-gap: .8rem; align-items: center; padding: .5rem 0; border-bottom: 1px solid var(--sh-line); }
+.sh-assess__item svg { width: 2rem; height: 2rem; grid-row: span 2; }
+.sh-assess__item svg circle { fill: var(--sh-tint); }
+.sh-assess__item svg path { fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.sh-assess__item.is-ok svg path { stroke: var(--sh-ok); }
+.sh-assess__item.is-warn svg circle { fill: var(--sh-warn); }
+.sh-assess__item.is-warn svg path { stroke: var(--sh-primary); }
+.sh-assess__item strong { font-weight: 600; font-size: .98rem; line-height: 1.4; }
+.sh-assess__item em { font-style: normal; font-size: .8rem; font-weight: 600; color: var(--sh-ok); grid-row: span 2; }
+.sh-assess__item.is-warn em { color: #8A5A00; }
+.sh-assess__item span { grid-column: 2; font-size: .83rem; line-height: 1.4; color: var(--sh-soft); }
+.sh-assess__score { display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: 1rem; padding-top: 1rem; }
+.sh-assess__score small { display: block; font-size: .8rem; color: var(--sh-soft); }
+.sh-assess__score b { display: block; font: 800 2.6rem/1 var(--wp--preset--font-family--heading, inherit); font-variant-numeric: tabular-nums; }
+.sh-assess__was b { color: #8A90A8; text-decoration: line-through; text-decoration-color: var(--sh-warn); text-decoration-thickness: 3px; }
+.sh-assess__now { text-align: right; }
+.sh-assess__now b { color: var(--sh-accent); }
+.sh-assess__score svg { width: 100%; height: 1.5rem; margin-bottom: .6rem; }
+.sh-assess__score svg path { fill: none; stroke: var(--sh-accent); stroke-width: 2.5; stroke-linecap: round; }
+.sh-assess figcaption { font-size: .78rem; line-height: 1.5; color: var(--sh-soft); margin-top: .8rem; }

@@ -25,3 +25,6 @@ body { -webkit-font-smoothing: antialiased; overflow-x: clip; }
 /* Block style: Wordmark (paragraph). */
 .is-style-wordmark { font: 700 var(--wp--preset--font-size--wordmark)/.8 var(--wp--preset--font-family--brand); letter-spacing: -.05em; text-align: center; user-select: none; }
 .is-style-wordmark strong { font-weight: inherit; color: var(--wp--preset--color--accent); }
+
+/* Sections run edge to edge: no root gap before the footer. */
+.wp-site-blocks > footer { margin-block-start: 0; }

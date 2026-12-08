@@ -26,7 +26,7 @@ add_action(
 		foreach ( sharifu_stylesheets() as $name ) {
 			$handle = 'sharifu-' . $name;
 			$rel    = 'assets/css/' . $name . '.css';
-			wp_enqueue_style( $handle, get_stylesheet_directory_uri() . '/' . $rel, array(), SHARIFU_THEME_VERSION );
+			wp_enqueue_style( $handle, get_stylesheet_directory_uri() . '/' . $rel, array(), SHARIFU_THEME_VERSION . '.' . filemtime( get_stylesheet_directory() . '/' . $rel ) );
 			wp_style_add_data( $handle, 'path', get_stylesheet_directory() . '/' . $rel );
 		}
 	}
@@ -66,5 +66,61 @@ add_action(
 		if ( is_readable( $file ) ) {
 			wp_print_inline_script_tag( file_get_contents( $file ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
 		}
+	}
+);
+
+/**
+ * Homepage section styles and the small script that draws the line between the 5 fundamentals.
+ * Loaded only where the sections are used (the front page for now; inner pages join in Phase 5).
+ */
+function sharifu_uses_sections() {
+	return is_front_page();
+}
+
+add_action(
+	'wp_enqueue_scripts',
+	static function () {
+		if ( ! sharifu_uses_sections() ) {
+			return;
+		}
+		$rel = 'assets/css/sections.css';
+		wp_enqueue_style( 'sharifu-sections', get_stylesheet_directory_uri() . '/' . $rel, array( 'sharifu-base' ), SHARIFU_THEME_VERSION . '.' . filemtime( get_stylesheet_directory() . '/' . $rel ) );
+		wp_style_add_data( 'sharifu-sections', 'path', get_stylesheet_directory() . '/' . $rel );
+		wp_enqueue_script( 'sharifu-path-steps', get_stylesheet_directory_uri() . '/assets/js/path-steps.js', array(), SHARIFU_THEME_VERSION . '.' . filemtime( get_stylesheet_directory() . '/assets/js/path-steps.js' ), array( 'strategy' => 'defer', 'in_footer' => true ) );
+	}
+);
+
+add_action(
+	'after_setup_theme',
+	static function () {
+		add_editor_style( 'assets/css/sections.css' );
+	},
+	11
+);
+
+/**
+ * Block styles used by the homepage sections. CSS in assets/css/sections.css.
+ */
+add_action(
+	'init',
+	static function () {
+		register_block_style( 'core/group', array( 'name' => 'path-step', 'label' => __( 'Path step', 'sharifu' ) ) );
+		register_block_style( 'core/paragraph', array( 'name' => 'counter', 'label' => __( 'Counter', 'sharifu' ) ) );
+		register_block_style( 'core/group', array( 'name' => 'card', 'label' => __( 'Card', 'sharifu' ) ) );
+		register_block_style( 'core/list', array( 'name' => 'checks', 'label' => __( 'Checks', 'sharifu' ) ) );
+		register_block_style( 'core/list', array( 'name' => 'lines', 'label' => __( 'Lines', 'sharifu' ) ) );
+		register_block_style( 'core/paragraph', array( 'name' => 'text-link', 'label' => __( 'Underlined link', 'sharifu' ) ) );
+		register_block_style( 'core/table', array( 'name' => 'compare', 'label' => __( 'Compare', 'sharifu' ) ) );
+		register_block_style( 'core/cover', array( 'name' => 'portrait', 'label' => __( 'Portrait', 'sharifu' ) ) );
+	}
+);
+
+/**
+ * Pattern category for the theme's section patterns (patterns/*.php).
+ */
+add_action(
+	'init',
+	static function () {
+		register_block_pattern_category( 'sharifu', array( 'label' => __( 'Sharifu sections', 'sharifu' ) ) );
 	}
 );
