@@ -18,21 +18,23 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SHARIFU_PAGES_VERSION = '2';
+const SHARIFU_PAGES_VERSION = '3';
+const SHARIFU_SEO_VERSION = '1';
 
 /**
  * Page list: path, title, pattern slug, SEO title, meta description.
  */
 function sharifu_page_list() {
+	// path, title, pattern, SEO title, meta description, focus keyword plus related keywords.
 	return array(
-		array( 'approach', 'Approach', 'page-approach', 'The 5 Checks: How We Diagnose a WordPress Site, Sharifu', '5 checks before we recommend anything. See what we look at, what you get, and what we need from you. No passwords for a first look.' ),
-		array( 'services', 'Services', 'page-services', 'WordPress Fix, Speed, Care and Rebuild Services, Sharifu', 'Start from what you are seeing: something broken, a slow site, or a rebuild question. Every job starts with a diagnosis and a fixed price.' ),
-		array( 'services/fix', 'Fix', 'page-fix', 'WordPress and WooCommerce Repair: Forms, Checkout, Hacks', 'Broken forms, failing checkout, update damage or a hacked site. We find the real cause, fix it, and show you what it was.' ),
-		array( 'services/care', 'Speed and care', 'page-care', 'WordPress Speed and Maintenance Plans for Business Sites', 'Safe updates, tested backups, steady speed, problems caught early. Monthly care $120, or every 3 months for $250.' ),
-		array( 'services/rebuild', 'Rebuild or move', 'page-rebuild', 'Do You Need a New Website? When a Rebuild Makes Sense', 'Most websites do not need a rebuild. 4 signs a fix is enough, 4 signs it is not, and what a store build or Shopify move costs.' ),
-		array( 'about', 'About', 'page-about', 'About Sharifu: WordPress and WooCommerce Specialists', '2 people from first look to final fix. Based in Doha, working with business owners across the US.' ),
-		array( 'contact', 'Contact', 'page-contact', 'Contact Sharifu: Get a Free Website Audit', 'Send your website link and one line about what bothers you. No passwords. We reply within 1 business day.' ),
-		array( 'privacy', 'Privacy policy', 'page-privacy', 'Privacy Policy, Sharifu', 'What sharifu.com collects when you use the site or the audit form, why, and how to have it removed.' ),
+		array( 'approach', 'Approach', 'page-approach', 'Free WordPress Website Audit: The 5 Checks, Sharifu', 'Get a free WordPress website audit. We check 5 things, then send written findings and your top 5 fixes within 5 working days. No passwords needed.', 'free website audit,wordpress website audit,website audit for small business,woocommerce audit' ),
+		array( 'services', 'Services', 'page-services', 'WordPress and WooCommerce Services: Fix, Care, Rebuild', 'WordPress and WooCommerce help for US businesses: repair, speed, monthly maintenance and store builds. Fixed prices, written before we start.', 'wordpress services,woocommerce services,wordpress help for small business,wordpress support' ),
+		array( 'services/fix', 'Fix', 'page-fix', 'WordPress Not Working? Fix Forms, Checkout and Hacks', 'WordPress site broken, checkout failing or form emails missing? We find the cause and fix it. Fix sprint $450, price written before we start.', 'wordpress site not working,fix woocommerce checkout,wordpress repair,hacked wordpress site' ),
+		array( 'services/care', 'Speed and care', 'page-care', 'WordPress Maintenance Plans: Monthly or Quarterly', 'WordPress maintenance and speed care for business sites. Backups, safe updates and security checks. $120 a month or $250 every 3 months.', 'wordpress maintenance plan,wordpress maintenance services,wordpress speed optimization,website maintenance' ),
+		array( 'services/rebuild', 'Rebuild or move', 'page-rebuild', 'New Website or Fix? WooCommerce to Shopify Moves', 'Do you need a new website or just a fix? 4 signs each way, plus store builds and WooCommerce to Shopify moves from $1,500.', 'do i need a new website,woocommerce to shopify migration,website redesign or fix,shopify store build' ),
+		array( 'about', 'About', 'page-about', 'About Sharifu: WordPress and WooCommerce Developers', 'Meet Sharif and Monisha, the 2 WordPress and WooCommerce specialists behind Sharifu. Based in Doha, working with US businesses.', 'wordpress developer,woocommerce developer,wordpress specialist' ),
+		array( 'contact', 'Contact', 'page-contact', 'Contact a WordPress Developer: Free Website Audit', 'Need WordPress help? Send your website link and one line about what bothers you. No passwords. We reply within 1 business day.', 'hire a wordpress developer,wordpress help,contact wordpress developer' ),
+		array( 'privacy', 'Privacy policy', 'page-privacy', 'Privacy Policy, Sharifu', 'What sharifu.com collects when you use the site or the audit form, why, and how to have it removed.', '' ),
 	);
 }
 
@@ -82,6 +84,24 @@ function sharifu_setup_pages( $replace = array( 'privacy' ) ) {
 		update_post_meta( $id, 'rank_math_title', $seo );
 		update_post_meta( $id, 'rank_math_description', $desc );
 		$log[] = ( $existing ? 'replaced' : 'created' ) . " /$path/ ($id)";
+	}
+
+	// SEO title, description and keywords: set once per SHARIFU_SEO_VERSION on all listed pages,
+	// so later edits in Rank Math are kept until the version is raised.
+	if ( get_option( 'sharifu_seo_version' ) !== SHARIFU_SEO_VERSION ) {
+		foreach ( sharifu_page_list() as $p ) {
+			$page = get_page_by_path( $p[0], OBJECT, 'page' );
+			if ( ! $page ) {
+				continue;
+			}
+			update_post_meta( $page->ID, 'rank_math_title', $p[3] );
+			update_post_meta( $page->ID, 'rank_math_description', $p[4] );
+			if ( ! empty( $p[5] ) ) {
+				update_post_meta( $page->ID, 'rank_math_focus_keyword', $p[5] );
+			}
+			$log[] = 'seo set /' . $p[0] . '/';
+		}
+		update_option( 'sharifu_seo_version', SHARIFU_SEO_VERSION, false );
 	}
 
 	$privacy = get_page_by_path( 'privacy', OBJECT, 'page' );

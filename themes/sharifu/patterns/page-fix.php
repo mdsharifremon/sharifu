@@ -11,15 +11,15 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow"><a href="/services/">Services</a> / Fix</p>
+<p class="is-style-eyebrow"><a href="/services/">Services</a> / WordPress repair</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">Something on your website stopped working. <strong>Get it found and fixed properly.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">WordPress site not working? <strong>We find the cause and fix it.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Forms that stopped sending. A checkout that fails sometimes. A site that broke after an update. We find the real cause, fix it, and show you what it was.</p>
+<p class="sh-lead">A contact form that stopped sending, a WooCommerce checkout that fails, or a site that broke after an update. We find the real cause, fix it, and show you what it was.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -33,7 +33,7 @@
 <!-- /wp:buttons -->
 
 <!-- wp:paragraph {"className":"sh-assure"} -->
-<p class="sh-assure">A fix sprint is $450, written before we start. No passwords for the first look.</p>
+<p class="sh-assure">A WordPress fix sprint is $450, written before we start. No passwords for the first look.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
@@ -42,7 +42,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">This is for you if</p>
+<p class="is-style-eyebrow">Signs you need WordPress repair</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -88,7 +88,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">What changes</p>
+<p class="is-style-eyebrow">Before and after a fix</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -106,7 +106,7 @@
 
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-how","layout":{"type":"constrained"},"anchor":"how"} -->
 <section class="wp-block-group alignfull sh-sec sh-how" id="how"><!-- wp:heading {"className":"sh-how__title"} -->
-<h2 class="wp-block-heading sh-how__title">How a fix <strong>works.</strong></h2>
+<h2 class="wp-block-heading sh-how__title">How WordPress repair <strong>works.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:group {"className":"sh-how__list","layout":{"type":"default"}} -->
@@ -180,7 +180,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">What is included</p>
+<p class="is-style-eyebrow">WordPress repair price</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -242,7 +242,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-text-link"} -->
-<p class="is-style-text-link">So it does not happen again: <a href="/services/care/">see how monthly care works</a>.</p>
+<p class="is-style-text-link">So it does not happen again: <a href="/services/care/">see our WordPress maintenance plans</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -258,26 +258,26 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"sh-faq__title"} -->
-<h2 class="wp-block-heading sh-faq__title">Questions about <strong>fixing your site</strong></h2>
+<h2 class="wp-block-heading sh-faq__title">Questions about <strong>WordPress repair</strong></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:accordion {"autoclose":true} -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">My checkout is not working. Can you fix it?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Why is my WooCommerce checkout not working?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>Yes. We find the cause first: a plugin conflict, a payment error, a theme override or a server limit. Checkout problems cost orders every day, so send your link and what customers see. A fix sprint is $450, written before we start. If it needs more than 8 hours, we stop and ask first.</p>
+<p>Yes, we can fix it. We find the cause first: a plugin conflict, a payment error, a theme override or a server limit. Checkout problems cost orders every day, so send your link and what customers see. A fix sprint is $450, written before we start. If it needs more than 8 hours, we stop and ask first.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item -->
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">My contact form or order emails are not arriving. Why?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Why are my contact form or WooCommerce order emails not arriving?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
@@ -289,7 +289,7 @@
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">My WordPress site was hacked. Can you help?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Can you fix a hacked WordPress site?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
@@ -330,11 +330,57 @@
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>Good. An audit gives you a written list to hand to them. We can also do a single job alongside them.</p>
+<p>Good. Our <a href="/approach/">free website audit</a> gives you a written list to hand to them. We can also do a single job alongside them.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is a WordPress fix a one time job?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Yes. The fix sprint is one time. To stop problems coming back, you can add <a href="/services/care/">monthly or quarterly WordPress maintenance</a>, but you do not have to.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item --></div>
 <!-- /wp:accordion --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Keep reading</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Related <strong>help.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-lines sh-symptoms"} -->
+<ul class="wp-block-list is-style-lines sh-symptoms"><!-- wp:list-item -->
+<li><a href="/services/care/">WordPress maintenance so it does not break again</a> <span>Care</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/approach/">Not sure what broke? Start with the free website audit</a> <span>Approach</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/rebuild/">When repair costs more than a new website</a> <span>Rebuild</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/contact/">Tell us what your site is doing</a> <span>Contact</span></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 

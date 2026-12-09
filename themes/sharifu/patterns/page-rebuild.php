@@ -11,15 +11,15 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow"><a href="/services/">Services</a> / Rebuild or move</p>
+<p class="is-style-eyebrow"><a href="/services/">Services</a> / New website or Shopify move</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">Most websites do not need a rebuild. <strong>Here is how to tell if yours does.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">Do I need a new website? <strong>Most sites only need a fix.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">A rebuild is the most expensive answer, so it should be the last one. We only recommend it when the 5 checks show a fix would cost you more in the long run.</p>
+<p class="sh-lead">A new website is the most expensive answer, so it should be the last one. We only recommend a rebuild or a WooCommerce to Shopify move when our <a href="/approach/">5 checks</a> show a fix would cost you more.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -42,7 +42,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">A fix is enough if</p>
+<p class="is-style-eyebrow">When fixing your website is enough</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -80,7 +80,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">A rebuild is the honest answer if</p>
+<p class="is-style-eyebrow">When a new website is the honest answer</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -112,7 +112,7 @@
 
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-how","layout":{"type":"constrained"},"anchor":"how"} -->
 <section class="wp-block-group alignfull sh-sec sh-how" id="how"><!-- wp:heading {"className":"sh-how__title"} -->
-<h2 class="wp-block-heading sh-how__title">What a rebuild <strong>looks like.</strong></h2>
+<h2 class="wp-block-heading sh-how__title">What a website rebuild <strong>looks like.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:group {"className":"sh-how__list","layout":{"type":"default"}} -->
@@ -127,7 +127,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>The free audit tells us whether a rebuild is really needed. If a fix is enough, we say so.</p>
+<p>The <a href="/approach/">free website audit</a> tells us whether a rebuild is really needed. If a <a href="/services/fix/">fix</a> is enough, we say so.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -186,7 +186,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">What is included</p>
+<p class="is-style-eyebrow">Shopify store build and move cost</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -244,7 +244,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-text-link"} -->
-<p class="is-style-text-link">Not sure it needs a rebuild? <a href="/services/fix/">See how a fix works</a>.</p>
+<p class="is-style-text-link">Not sure it needs a rebuild? <a href="/services/fix/">See how WordPress repair works</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -260,14 +260,14 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"sh-faq__title"} -->
-<h2 class="wp-block-heading sh-faq__title">Questions about <strong>rebuilds and moves</strong></h2>
+<h2 class="wp-block-heading sh-faq__title">Questions about <strong>new websites and Shopify moves</strong></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:accordion {"autoclose":true} -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Can you move my WooCommerce store to Shopify?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Can you migrate my WooCommerce store to Shopify, and what does it cost?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
@@ -279,7 +279,7 @@
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Will I lose my Google rankings?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Will I lose my Google rankings if I rebuild or move my website?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
@@ -323,8 +323,54 @@
 <p>Send it anyway. We also build Shopify stores and move stores to it. We will say plainly if your problem is one we should not take on.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">What if my site only needs speed or SEO fixes?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Then we say so, and you save the cost of a rebuild. See <a href="/services/care/">WordPress speed and maintenance</a>.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item --></div>
 <!-- /wp:accordion --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Keep reading</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Before you <strong>decide.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-lines sh-symptoms"} -->
+<ul class="wp-block-list is-style-lines sh-symptoms"><!-- wp:list-item -->
+<li><a href="/approach/">Get a free website audit first</a> <span>Approach</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/fix/">What WordPress repair can solve without a rebuild</a> <span>Fix</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/care/">Keep a new or existing site healthy with maintenance</a> <span>Care</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/about/">Who would build your store</a> <span>About</span></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 

@@ -11,15 +11,15 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow"><a href="/services/">Services</a> / Speed and care</p>
+<p class="is-style-eyebrow"><a href="/services/">Services</a> / WordPress maintenance</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">A website you can <strong>stop worrying about.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">WordPress maintenance plans <strong>you can stop worrying about.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Updates done safely, with a backup first. Speed kept up. Problems caught before your customers meet them. Every month, or every 3 months if your site changes rarely.</p>
+<p class="sh-lead">Safe WordPress updates with a backup first, speed checks and security checks, so problems are caught before your customers meet them. Every month, or every 3 months if your site changes rarely.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -42,7 +42,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">This is for you if</p>
+<p class="is-style-eyebrow">Who needs WordPress maintenance</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -100,7 +100,7 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">What every visit includes</p>
+<p class="is-style-eyebrow">What a WordPress maintenance plan includes</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -149,15 +149,15 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-care-plans","backgroundColor":"white","layout":{"type":"constrained"},"anchor":"plans"} -->
 <section class="wp-block-group alignfull sh-sec sh-care-plans has-white-background-color has-background" id="plans"><!-- wp:group {"className":"sh-head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">Pick how often</p>
+<p class="is-style-eyebrow">Pricing</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Not every site needs <strong>a visit every month.</strong></h2>
+<h2 class="wp-block-heading">Choose monthly or quarterly <strong>WordPress care.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">A busy store changes every week. A simple business site may only need a check every 3 months. Same work, different rhythm.</p>
+<p class="sh-lead">A busy WooCommerce store changes every week. A simple business site may only need a check every 3 months. Same work, different rhythm.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -260,27 +260,27 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"sh-plans__note"} -->
-<p class="sh-plans__note">You can switch between plans or cancel at the end of any paid period. Something broken now? <a href="/services/fix/">Start with a fix</a>.</p>
+<p class="sh-plans__note">You can switch between plans or cancel at the end of any paid period. Something broken now? <a href="/services/fix/">Start with a WordPress repair</a>.</p>
 <!-- /wp:paragraph --></section>
 <!-- /wp:group -->
 
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-speed","layout":{"type":"constrained"},"anchor":"speed"} -->
 <section class="wp-block-group alignfull sh-sec sh-speed" id="speed"><!-- wp:group {"className":"sh-head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">Speed, once</p>
+<p class="is-style-eyebrow">WordPress speed optimization</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Only want it fast? <strong>One sprint, no plan.</strong></h2>
+<h2 class="wp-block-heading">Only want a faster site? <strong>One sprint, no plan.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">The fix and speed sprint makes a slow site fast in one go, without a monthly plan. $450, up to 8 developer hours, with a before and after report.</p>
+<p class="sh-lead">The fix and speed sprint makes a slow WordPress site fast in one go, without a maintenance plan. $450, up to 8 developer hours, with a before and after report.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-text-link"} -->
-<p class="is-style-text-link"><a href="/services/fix/">See how a fix sprint works</a></p>
+<p class="is-style-text-link"><a href="/services/fix/">See how a WordPress fix sprint works</a></p>
 <!-- /wp:paragraph --></section>
 <!-- /wp:group -->
 
@@ -294,14 +294,14 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"sh-faq__title"} -->
-<h2 class="wp-block-heading sh-faq__title">Questions about <strong>monthly care</strong></h2>
+<h2 class="wp-block-heading sh-faq__title">Questions about <strong>WordPress maintenance</strong></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:accordion {"autoclose":true} -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do I need this if nothing is broken?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do I need a WordPress maintenance plan if nothing is broken?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
@@ -361,7 +361,7 @@
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Why is my WordPress or WooCommerce site slow?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Why is my WordPress or WooCommerce site slow, and can you speed it up?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
@@ -373,16 +373,50 @@
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Can you just make it fast once?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Can you just make my site fast once?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>Yes. The fix and speed sprint is a one time job: $450 for up to 8 developer hours, with a before and after report.</p>
+<p>Yes. The <a href="/services/fix/">fix and speed sprint</a> is a one time job: $450 for up to 8 developer hours, with a before and after report.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item --></div>
 <!-- /wp:accordion --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Keep reading</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Related <strong>help.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-lines sh-symptoms"} -->
+<ul class="wp-block-list is-style-lines sh-symptoms"><!-- wp:list-item -->
+<li><a href="/services/fix/">Something broken right now? WordPress repair</a> <span>Fix</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/approach/">See what the free website audit checks</a> <span>Approach</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/">Every service and its fixed price</a> <span>Services</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/contact/">Ask which plan fits your site</a> <span>Contact</span></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 

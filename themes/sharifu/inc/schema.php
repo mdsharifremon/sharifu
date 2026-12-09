@@ -6,6 +6,7 @@
  * so this file only adds what is page specific and points back to it by @id:
  * - BreadcrumbList on every inner page (skipped when Rank Math breadcrumbs are on, because Rank Math adds its own)
  * - Service on the service pages
+ * - FAQPage from the visible accordion (same text as on the page)
  * - Person (Sharif and Monisha) and ProfessionalService on About
  *
  * Turn it off with: add_filter( 'sharifu_page_schema', '__return_false' );
@@ -28,7 +29,7 @@ function sharifu_schema_pages() {
 		),
 		'services/care' => array(
 			'type'  => 'Service',
-			'name'  => 'WordPress speed and monthly care',
+			'name'  => 'WordPress maintenance and speed care',
 			'desc'  => 'Safe updates, backups, steady speed and problems caught early, for WordPress and WooCommerce sites.',
 			'offer' => array( 'price' => '120', 'desc' => 'Monthly care: 1 website, updates and backups every month, up to 2 hours of work each month.', 'unit' => 'MON' ),
 			'more'  => array( array( 'price' => '250', 'desc' => 'Quarterly care: 1 website, updates and backups every 3 months, up to 2 hours of work each quarter.', 'unit' => 'QAN' ) ),
@@ -135,6 +136,22 @@ add_action(
 				'founder'     => array( '@id' => $home . '#sharif' ),
 				'employee'    => array( array( '@id' => $home . '#sharif' ), array( '@id' => $home . '#monisha' ) ),
 			);
+		}
+
+		// FAQPage from the visible accordion on the page (questions and answers are the same text people read).
+		$html = do_blocks( $post->post_content );
+		if ( preg_match_all( '#wp-block-accordion-heading__toggle-title">(.*?)</span>.*?<div[^>]*class="wp-block-accordion-panel[^"]*"[^>]*>(.*?)</div>#s', $html, $m, PREG_SET_ORDER ) ) {
+			$faq = array();
+			foreach ( $m as $qa ) {
+				$faq[] = array(
+					'@type'          => 'Question',
+					'name'           => wp_strip_all_tags( $qa[1] ),
+					'acceptedAnswer' => array( '@type' => 'Answer', 'text' => trim( wp_strip_all_tags( $qa[2] ) ) ),
+				);
+			}
+			if ( $faq ) {
+				$graph[] = array( '@type' => 'FAQPage', '@id' => $url . '#faq', 'mainEntity' => $faq, 'isPartOf' => array( '@id' => $url . '#webpage' ) );
+			}
 		}
 
 		if ( ! $graph ) {

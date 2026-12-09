@@ -15,11 +15,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">The 2 people who will <strong>work on your website.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">WordPress and WooCommerce specialists: <strong>the 2 people behind your website.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Sharif checks your site and does the work. Monisha keeps you informed in plain English. You talk to the people doing the job, from the first look to the final fix.</p>
+<p class="sh-lead">Sharif is the WordPress developer who checks your site and does the work. Monisha keeps you informed in plain English. Based in Doha, Qatar, working with US businesses from first look to final fix.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -58,7 +58,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"is-style-text-link"} -->
-<p class="is-style-text-link"><a href="/approach/">See the 5 checks we run on every site</a></p>
+<p class="is-style-text-link"><a href="/approach/">See the 5 checks in our free website audit</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -140,6 +140,40 @@
 
 <!-- wp:list-item -->
 <li>Legal advice. We check against named standards, but we are not lawyers.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Keep reading</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What we <strong>do for clients.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-lines sh-symptoms"} -->
+<ul class="wp-block-list is-style-lines sh-symptoms"><!-- wp:list-item -->
+<li><a href="/services/fix/">WordPress and WooCommerce repair</a> <span>Fix</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/care/">WordPress maintenance and speed</a> <span>Care</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/rebuild/">New websites and WooCommerce to Shopify moves</a> <span>Rebuild</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/contact/">Write to Sharif or Monisha</a> <span>Contact</span></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group --></div>

@@ -11,15 +11,15 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">Our approach</p>
+<p class="is-style-eyebrow">Website audit</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">5 checks <strong>before we recommend anything.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">Free WordPress website audit: <strong>5 checks before we recommend anything.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Most website problems are quiet. So we do not guess. We check the same 5 things on every site, then tell you what we found, in plain English.</p>
+<p class="sh-lead">Most website problems are quiet. So our website audit checks the same 5 things on every WordPress or WooCommerce site, then tells you what we found in plain English. No guessing.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -28,12 +28,12 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/services/">See what it costs</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/services/">See what fixes cost</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
 <!-- wp:paragraph {"className":"sh-assure"} -->
-<p class="sh-assure">Free audit. No passwords. If your site is healthy, we will tell you.</p>
+<p class="sh-assure">Free website audit. No passwords. If your site is healthy, we will tell you.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
@@ -48,30 +48,30 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Found a problem? <strong>Here is what fixes it.</strong></h2>
+<h2 class="wp-block-heading">Found a problem? <strong>Here is how we fix it.</strong></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-lines sh-symptoms"} -->
 <ul class="wp-block-list is-style-lines sh-symptoms"><!-- wp:list-item -->
-<li><a href="/services/fix/">Reliability: forms, checkout and errors</a> <span>Fix</span></li>
+<li><a href="/services/fix/">Fix broken forms, checkout and errors on your WordPress site</a> <span>Reliability</span></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="/services/fix/">Conversion and trust: what stops a visitor buying or asking</a> <span>Fix</span></li>
+<li><a href="/services/fix/">Fix what stops visitors buying or sending an inquiry</a> <span>Conversion and trust</span></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="/services/care/">Speed and SEO: slow pages, indexing, redirects</a> <span>Speed and care</span></li>
+<li><a href="/services/care/">Speed up a slow WordPress site and fix SEO basics</a> <span>Speed and SEO</span></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="/services/care/">Compliance and risk: updates, security, backups</a> <span>Speed and care</span></li>
+<li><a href="/services/care/">WordPress maintenance: safe updates, security and backups</a> <span>Compliance and risk</span></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="/services/rebuild/">When fixing costs more than starting again</a> <span>Rebuild or move</span></li>
+<li><a href="/services/rebuild/">New website or fix? When a rebuild is the honest answer</a> <span>Rebuild or move</span></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group --></div>
@@ -86,7 +86,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">A written answer, <strong>not a sales pitch.</strong></h2>
+<h2 class="wp-block-heading">A written audit report, <strong>not a sales pitch.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
@@ -186,12 +186,24 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"sh-faq__title"} -->
-<h2 class="wp-block-heading sh-faq__title">Before you <strong>ask for an audit</strong></h2>
+<h2 class="wp-block-heading sh-faq__title">Questions about <strong>our website audit</strong></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:accordion {"autoclose":true} -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is the website audit really free?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Yes. In return we ask for a short, honest review. If you want us to fix what we find, a <a href="/services/fix/">WordPress fix sprint</a> is $450, and every price is written down before we start.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
 <h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is this an automated scan?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
@@ -229,18 +241,6 @@
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">What does it cost?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
-<!-- /wp:accordion-heading -->
-
-<!-- wp:accordion-panel -->
-<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>The audit is free. In return we ask for a short, honest review. If you want us to fix things, a fix and speed sprint is $450, and every price is written down before we start.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:accordion-panel --></div>
-<!-- /wp:accordion-item -->
-
-<!-- wp:accordion-item -->
-<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
 <h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do you need my passwords?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
@@ -258,11 +258,45 @@
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>Send it anyway. We also build Shopify stores and move stores to it. We will say plainly if your problem is one we should not take on.</p>
+<p>Send it anyway. We also build Shopify stores and <a href="/services/rebuild/">move WooCommerce stores to Shopify</a>. We will say plainly if your problem is one we should not take on.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item --></div>
 <!-- /wp:accordion --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Keep reading</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Where to go <strong>from the audit.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-lines sh-symptoms"} -->
+<ul class="wp-block-list is-style-lines sh-symptoms"><!-- wp:list-item -->
+<li><a href="/services/">See every service and its fixed price</a> <span>Services</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/fix/">WordPress repair for forms, checkout and hacks</a> <span>Fix</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/care/">WordPress maintenance plans, monthly or quarterly</a> <span>Care</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/about/">Meet the 2 people who run the audit</a> <span>About</span></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 

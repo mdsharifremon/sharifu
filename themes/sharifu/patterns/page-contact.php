@@ -11,15 +11,15 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">Contact</p>
+<p class="is-style-eyebrow">Contact a WordPress developer</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">Tell us what your website is doing. <strong>We will tell you what it needs.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">Need WordPress help? <strong>Tell us what your website is doing.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Even if the answer is nothing. Send a link and one line, and we reply within 1 business day.</p>
+<p class="sh-lead">We tell you what it needs, even if the answer is nothing. Send a link and one line, and we reply within 1 business day. The first <a href="/approach/">website audit</a> is free.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -209,12 +209,24 @@
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is the audit really free?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is the website audit really free?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>Yes. In return we ask for a short, honest review. If your site is healthy, we tell you, and you owe nothing.</p>
+<p>Yes. In return we ask for a short, honest review. If your site is healthy, we tell you, and you owe nothing. See <a href="/approach/">what the audit checks</a>.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">What does WordPress help cost?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>A <a href="/services/fix/">fix sprint is $450</a>, <a href="/services/care/">care is $120 a month or $250 every 3 months</a>, and a <a href="/services/rebuild/">store build or Shopify move starts at $1,500</a>. All prices are written before we start.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item -->
