@@ -117,13 +117,12 @@ add_action(
 			'@type'       => [ 'Organization', 'ProfessionalService' ],
 			'name'        => 'Sharifu',
 			'url'         => 'https://sharifu.com',
-			// [COPY NEEDED] Replace the two placeholders below with real values.
-			'telephone'   => '[COPY NEEDED: business phone, e.g. +1-555-000-0000]',
+			'telephone'   => '+97460033591',
 			'address'     => [
 				'@type'           => 'PostalAddress',
-				'addressLocality' => '[COPY NEEDED: city]',
-				'addressRegion'   => '[COPY NEEDED: state abbreviation]',
-				'addressCountry'  => 'US',
+				'streetAddress'   => 'Old Airport',
+				'addressLocality' => 'Doha',
+				'addressCountry'  => 'QA',
 			],
 			'description' => 'E-commerce web services for US businesses — WooCommerce, Shopify, and WordPress development.',
 			'areaServed'  => 'US',
