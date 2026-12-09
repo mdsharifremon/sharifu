@@ -6,7 +6,8 @@
  * What it changes, and only this:
  * - Creates each page below that does not exist yet, with its Rank Math title and description.
  * - Replaces the content of a listed page only if its path is in $replace below (Privacy: the
- *   old text is folded into the new pattern). Any other existing page is left alone.
+ *   old text is folded into the new pattern), or if the page holds a stale saved copy of our own
+ *   pattern instead of the pattern block. Any other existing page is left alone.
  * - Turns off (does not delete) Rank Math redirects that sent these paths to homepage sections,
  *   because those redirects would hide the new pages.
  * - Points WordPress's privacy page setting at /privacy/.
@@ -17,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SHARIFU_PAGES_VERSION = '1';
+const SHARIFU_PAGES_VERSION = '2';
 
 /**
  * Page list: path, title, pattern slug, SEO title, meta description.
@@ -45,9 +46,15 @@ function sharifu_setup_pages( $replace = array( 'privacy' ) ) {
 		list( $path, $title, $pattern, $seo, $desc ) = $p;
 		$content  = '<!-- wp:pattern {"slug":"sharifu/' . $pattern . '"} /-->';
 		$existing = get_page_by_path( $path, OBJECT, 'page' );
-		if ( $existing && ( ! in_array( $path, $replace, true ) || false !== strpos( $existing->post_content, 'sharifu/' . $pattern ) ) ) {
-			$log[] = "kept /$path/";
-			continue;
+		if ( $existing ) {
+			$has_pattern = false !== strpos( $existing->post_content, 'sharifu/' . $pattern );
+			// A copy of our own pattern saved straight into the page (not the pattern block) goes stale
+			// when the theme changes. Put the pattern block back. Pages with other content are kept.
+			$stale_copy = ! $has_pattern && false !== strpos( $existing->post_content, 'sh-page-hero' );
+			if ( $has_pattern || ( ! $stale_copy && ! in_array( $path, $replace, true ) ) ) {
+				$log[] = "kept /$path/";
+				continue;
+			}
 		}
 		$parent = 0;
 		if ( false !== strpos( $path, '/' ) ) {
