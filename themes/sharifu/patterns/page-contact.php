@@ -135,7 +135,17 @@
 <!-- wp:list-item -->
 <li><strong>How:</strong> start with the form or an email. If a call helps, we book it at a time that suits you</li>
 <!-- /wp:list-item --></ul>
-<!-- /wp:list --></div>
+<!-- /wp:list -->
+
+<!-- wp:paragraph {"className":"sh-social__label"} -->
+<p class="sh-social__label">Find us online</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"iconColor":"primary","iconColorValue":"#0B1B45","openInNewTab":true,"size":"has-small-icon-size","className":"is-style-logos-only sh-social","layout":{"type":"flex","justifyContent":"left"}} -->
+<ul class="wp-block-social-links has-small-icon-size has-icon-color has-primary-color is-style-logos-only sh-social"><!-- wp:social-link {"url":"https://www.linkedin.com/in/sharif-wordpress-woocommerce-specialist/","service":"linkedin","label":"Sharifu on LinkedIn","rel":"me noopener"} /-->
+
+<!-- wp:social-link {"url":"https://www.youtube.com/@sharifuhq","service":"youtube","label":"Sharifu on YouTube","rel":"me noopener"} /--></ul>
+<!-- /wp:social-links --></div>
 <!-- /wp:group -->
 
 <!-- wp:sharifu/audit-dock {"panelTitle":"Get your free audit.","stayInline":true,"openPath":""} -->

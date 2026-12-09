@@ -472,3 +472,13 @@ body:not(.home) .sh-sec.sh-agency { padding-bottom: var(--wp--preset--spacing--8
 .sh-contact__facts li { font-size: 1rem; }
 @media (max-width: 30rem) { .sh-person { grid-template-columns: 4.25rem minmax(0, 1fr); } .sh-person__img img { width: 4.25rem; height: 4.25rem; } }
 @media (max-width: 48rem) { .sh-person, .sh-contact__facts { text-align: left; } }
+
+/* Social links: small round icons, footer and contact page. */
+.sh-social { gap: .6rem; margin-top: 1.25rem; }
+.sh-social .wp-social-link a { padding: .55rem; border-radius: 50%; transition: background-color .25s ease, translate .25s ease; }
+.site-footer .sh-social .wp-social-link a { background: rgba(255,255,255,.1); }
+.site-footer .sh-social .wp-social-link a:hover { background: rgba(255,255,255,.22); translate: 0 -2px; }
+.sh-contact .sh-social .wp-social-link a { background: var(--wp--preset--color--paper); }
+.sh-contact .sh-social .wp-social-link a:hover { background: #E6ECFF; translate: 0 -2px; }
+.sh-social__label { margin-top: 1.5rem !important; font-size: .85rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--wp--preset--color--soft); }
+.sh-social__label + .sh-social { margin-top: .5rem; }
