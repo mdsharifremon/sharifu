@@ -9,7 +9,8 @@
  */
 ?>
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow">Services</p>
 <!-- /wp:paragraph -->
 
@@ -33,7 +34,8 @@
 
 <!-- wp:paragraph {"className":"sh-assure"} -->
 <p class="sh-assure">Every job starts with a diagnosis. Every price is written before we start.</p>
-<!-- /wp:paragraph --></section>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
 
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec","layout":{"type":"constrained"}} -->

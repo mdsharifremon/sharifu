@@ -8,7 +8,8 @@
  */
 ?>
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero sh-404","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-sec sh-page-hero sh-404"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<section class="wp-block-group alignfull sh-sec sh-page-hero sh-404"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow">Error 404</p>
 <!-- /wp:paragraph -->
 
@@ -36,5 +37,6 @@
 <!-- wp:list-item -->
 <li><a href="/contact/">Contact</a> <span>Get a free audit</span></li>
 <!-- /wp:list-item --></ul>
-<!-- /wp:list --></section>
+<!-- /wp:list --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->

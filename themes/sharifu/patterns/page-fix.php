@@ -9,7 +9,8 @@
  */
 ?>
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow"><a href="/services/">Services</a> / Fix</p>
 <!-- /wp:paragraph -->
 
@@ -33,7 +34,8 @@
 
 <!-- wp:paragraph {"className":"sh-assure"} -->
 <p class="sh-assure">A fix sprint is $450, written before we start. No passwords for the first look.</p>
-<!-- /wp:paragraph --></section>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
 
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec","layout":{"type":"constrained"}} -->
@@ -82,8 +84,8 @@
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName":"section","align":"full","className":"sh-split-sec--tint","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow">What changes</p>

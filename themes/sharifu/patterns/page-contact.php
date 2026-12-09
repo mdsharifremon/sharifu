@@ -3,51 +3,137 @@
  * Title: Page: Contact
  * Slug: sharifu/page-contact
  * Categories: sharifu-pages
- * Description: Contact page: the same form as the popup, shown in place.
+ * Description: Contact page: what to send, who you will talk to, the form in place, and common questions.
  * Post Types: page
  * Inserter: yes
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero sh-contact-sec","layout":{"type":"constrained"},"anchor":"start"} -->
-<section class="wp-block-group alignfull sh-sec sh-page-hero sh-contact-sec" id="start"><!-- wp:group {"className":"sh-contact","layout":{"type":"default"}} -->
-<div class="wp-block-group sh-contact"><!-- wp:group {"className":"sh-contact__text","layout":{"type":"default"}} -->
-<div class="wp-block-group sh-contact__text"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow">Contact</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">Tell us what your <strong>website is doing.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">Tell us what your website is doing. <strong>We will tell you what it needs.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">We will tell you what it needs. Even if the answer is nothing.</p>
+<p class="sh-lead">Even if the answer is nothing. Send a link and one line, and we reply within 1 business day.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-tell","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-tell"><!-- wp:group {"className":"sh-tell__card","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-tell__card"><!-- wp:paragraph {"className":"sh-tell__num"} -->
+<p class="sh-tell__num">01</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:list {"ordered":true,"className":"sh-contact__steps"} -->
-<ol class="wp-block-list sh-contact__steps"><!-- wp:list-item -->
-<li><strong>You tell us what you are seeing.</strong> A link and one line is enough.</li>
-<!-- /wp:list-item -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Your website address</h3>
+<!-- /wp:heading -->
 
-<!-- wp:list-item -->
-<li><strong>We check your site against 5 specific things.</strong> No passwords needed.</li>
-<!-- /wp:list-item -->
+<!-- wp:paragraph -->
+<p>The link is enough. No passwords for a first look.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-<!-- wp:list-item -->
-<li><strong>You get a clear answer:</strong> what is strong, what is weak, what is worth fixing.</li>
-<!-- /wp:list-item --></ol>
-<!-- /wp:list -->
+<!-- wp:group {"className":"sh-tell__card","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-tell__card"><!-- wp:paragraph {"className":"sh-tell__num"} -->
+<p class="sh-tell__num">02</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">What you noticed</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>One line in your own words: what customers see, or what feels off.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-tell__card","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-tell__card"><!-- wp:paragraph {"className":"sh-tell__num"} -->
+<p class="sh-tell__num">03</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">What matters most</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A deadline, a busy season, or a budget we should know about.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-contact-sec","backgroundColor":"white","layout":{"type":"constrained"},"anchor":"start"} -->
+<section class="wp-block-group alignfull sh-sec sh-contact-sec has-white-background-color has-background" id="start"><!-- wp:group {"className":"sh-contact","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-contact"><!-- wp:group {"className":"sh-contact__text","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-contact__text"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Who you will talk to</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">2 people. <strong>Write to either of us.</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"sh-person","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-person"><!-- wp:image {"sizeSlug":"full","className":"sh-person__img"} -->
+<figure class="wp-block-image size-full sh-person__img"><img src="/wp-content/uploads/2026/12/sharif-portrait.webp" alt="Sharif, founder of Sharifu" width="96" height="96" loading="lazy"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:group {"className":"sh-person__text","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-person__text"><!-- wp:paragraph {"className":"sh-person__name"} -->
+<p class="sh-person__name"><strong>Sharif</strong> Founder</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"sh-person__about"} -->
+<p class="sh-person__about">Something broken, slow, or a build question. Sharif checks your site and does the work.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"sh-person__mail"} -->
+<p class="sh-person__mail"><a href="mailto:sharif@sharifu.com">sharif@sharifu.com</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-person","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-person"><!-- wp:image {"sizeSlug":"full","className":"sh-person__img"} -->
+<figure class="wp-block-image size-full sh-person__img"><img src="/wp-content/uploads/2026/12/monisha-portrait.webp" alt="Monisha, co-founder of Sharifu" width="96" height="96" loading="lazy"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:group {"className":"sh-person__text","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-person__text"><!-- wp:paragraph {"className":"sh-person__name"} -->
+<p class="sh-person__name"><strong>Monisha</strong> Co-founder</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"sh-person__about"} -->
+<p class="sh-person__about">Prices, timing and how we work. Monisha keeps you informed in plain English.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"sh-person__mail"} -->
+<p class="sh-person__mail"><a href="mailto:monisha@sharifu.com">monisha@sharifu.com</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
 
 <!-- wp:list {"className":"is-style-lines sh-contact__facts"} -->
 <ul class="wp-block-list is-style-lines sh-contact__facts"><!-- wp:list-item -->
-<li>Email: <a href="mailto:hello@sharifu.com">hello@sharifu.com</a></li>
+<li><strong>Not sure who?</strong> <a href="mailto:hello@sharifu.com">hello@sharifu.com</a> reaches both of us</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>We reply within 1 business day</li>
+<li><strong>Reply:</strong> within 1 business day, even if the answer is that nothing needs doing</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Based in Doha, Qatar. Working with US businesses in writing and on scheduled calls.</li>
+<li><strong>Where:</strong> Doha, Qatar. Working with US businesses in writing and on scheduled calls</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>How:</strong> start with the form or an email. If a call helps, we book it at a time that suits you</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group -->
@@ -59,5 +145,81 @@
 <p>No passwords. No sales pressure.</p>
 <!-- /wp:paragraph -->
 <!-- /wp:sharifu/audit-dock --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-faq","layout":{"type":"constrained"},"anchor":"faq"} -->
+<section class="wp-block-group alignfull sh-sec sh-faq" id="faq"><!-- wp:group {"className":"sh-faq__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__inner"><!-- wp:group {"className":"sh-faq__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Common questions</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":"sh-faq__title"} -->
+<h2 class="wp-block-heading sh-faq__title">Before you <strong>get in touch</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:accordion {"autoclose":true} -->
+<div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">What happens after I send the form?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>We read it and reply within 1 business day. If you asked for an audit, you get written findings and the top 5 fixes within 5 working days.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do you need my passwords?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Not for the first look. For paid work we ask for a separate login that you can remove afterwards.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do we need a call?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>No. Most of our work happens in writing, so you have a record of everything. If a call helps, we book it at a time that suits you in the US.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is the audit really free?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Yes. In return we ask for a short, honest review. If your site is healthy, we tell you, and you owe nothing.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Which email should I use?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Sharif for anything technical, Monisha for prices and timing, or hello@sharifu.com if you are not sure. All of them reach a person.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item --></div>
+<!-- /wp:accordion --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

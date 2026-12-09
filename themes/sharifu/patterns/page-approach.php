@@ -9,7 +9,8 @@
  */
 ?>
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow">Our approach</p>
 <!-- /wp:paragraph -->
 
@@ -33,13 +34,14 @@
 
 <!-- wp:paragraph {"className":"sh-assure"} -->
 <p class="sh-assure">Free audit. No passwords. If your site is healthy, we will tell you.</p>
-<!-- /wp:paragraph --></section>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
 
 <!-- wp:pattern {"slug":"sharifu/fundamentals"} /-->
 
-<!-- wp:group {"tagName":"section","align":"full","className":"sh-split-sec--tint","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow">Where each check leads</p>
@@ -118,8 +120,8 @@
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName":"section","align":"full","className":"sh-split-sec--tint","layout":{"type":"constrained"}} -->
-<section class="wp-block-group alignfull sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
 <p class="is-style-eyebrow">What we need from you</p>
@@ -151,6 +153,8 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"sharifu/how"} /-->
 
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-band","backgroundColor":"deep","textColor":"white","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-band has-white-color has-deep-background-color has-text-color has-background"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
