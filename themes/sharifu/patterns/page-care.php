@@ -19,7 +19,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Safe WordPress updates with a backup first, speed checks and security checks, so problems are caught before your customers meet them. Every month, or every 3 months if your site changes rarely.</p>
+<p class="sh-lead">Our WordPress maintenance plan covers safe updates with a backup first, speed checks and security checks, so problems are caught before your customers meet them. Every month, or every 3 months if your site changes rarely.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -153,7 +153,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Choose monthly or quarterly <strong>WordPress care.</strong></h2>
+<h2 class="wp-block-heading">Choose a monthly or quarterly <strong>WordPress maintenance plan.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
@@ -318,14 +318,14 @@
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>We back up before we update, so the site can go back to how it was. Then we find the cause and fix it.</p>
+<p>We back up before we update, so the site can go back to how it was. Then we find the cause and fix it. WordPress documents why this matters in its <a href="https://developer.wordpress.org/advanced-administration/security/backup/" target="_blank" rel="noopener">backup guide</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item -->
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Monthly or every 3 months?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Which WordPress maintenance plan is right for my site: monthly or every 3 months?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->

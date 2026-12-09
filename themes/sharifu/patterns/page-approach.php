@@ -15,11 +15,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">Free WordPress website audit: <strong>5 checks before we recommend anything.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">Free website audit for WordPress: <strong>5 checks before we recommend anything.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Most website problems are quiet. So our website audit checks the same 5 things on every WordPress or WooCommerce site, then tells you what we found in plain English. No guessing.</p>
+<p class="sh-lead">Most website problems are quiet. So our WordPress website audit checks the same 5 things on every site, WooCommerce stores included, then tells you what we found in plain English. No guessing.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -86,7 +86,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">A written audit report, <strong>not a sales pitch.</strong></h2>
+<h2 class="wp-block-heading">A free website audit report, <strong>not a sales pitch.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
@@ -97,7 +97,7 @@
 <!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-checks"} -->
 <ul class="wp-block-list is-style-checks"><!-- wp:list-item -->
-<li>Up to 3 pages checked against the 5 fundamentals</li>
+<li>Your WordPress website audit covers up to 3 pages, checked against the 5 fundamentals</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -186,14 +186,14 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"sh-faq__title"} -->
-<h2 class="wp-block-heading sh-faq__title">Questions about <strong>our website audit</strong></h2>
+<h2 class="wp-block-heading sh-faq__title">Questions about <strong>our WordPress website audit</strong></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
 <!-- wp:accordion {"autoclose":true} -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is the website audit really free?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is the WordPress website audit really free?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
@@ -210,14 +210,14 @@
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>No. Sharif checks your site himself and tests it the way a customer uses it: the forms, the checkout and the pages on a phone. Tools help with measuring, but a person reads the results.</p>
+<p>No. Sharif checks your site himself and tests it the way a customer uses it: the forms, the checkout and the pages on a phone. Tools help with measuring, such as the <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener">Core Web Vitals</a> Google measures, but a person reads the results of your WordPress website audit.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item -->
 
 <!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
-<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">How long does it take?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">How long does a WordPress website audit take?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->

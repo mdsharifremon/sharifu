@@ -19,7 +19,7 @@
 defined( 'ABSPATH' ) || exit;
 
 const SHARIFU_PAGES_VERSION = '3';
-const SHARIFU_SEO_VERSION = '1';
+const SHARIFU_SEO_VERSION = '2';
 
 /**
  * Page list: path, title, pattern slug, SEO title, meta description.
@@ -27,13 +27,13 @@ const SHARIFU_SEO_VERSION = '1';
 function sharifu_page_list() {
 	// path, title, pattern, SEO title, meta description, focus keyword plus related keywords.
 	return array(
-		array( 'approach', 'Approach', 'page-approach', 'Free WordPress Website Audit: The 5 Checks, Sharifu', 'Get a free WordPress website audit. We check 5 things, then send written findings and your top 5 fixes within 5 working days. No passwords needed.', 'free website audit,wordpress website audit,website audit for small business,woocommerce audit' ),
-		array( 'services', 'Services', 'page-services', 'WordPress and WooCommerce Services: Fix, Care, Rebuild', 'WordPress and WooCommerce help for US businesses: repair, speed, monthly maintenance and store builds. Fixed prices, written before we start.', 'wordpress services,woocommerce services,wordpress help for small business,wordpress support' ),
-		array( 'services/fix', 'Fix', 'page-fix', 'WordPress Not Working? Fix Forms, Checkout and Hacks', 'WordPress site broken, checkout failing or form emails missing? We find the cause and fix it. Fix sprint $450, price written before we start.', 'wordpress site not working,fix woocommerce checkout,wordpress repair,hacked wordpress site' ),
-		array( 'services/care', 'Speed and care', 'page-care', 'WordPress Maintenance Plans: Monthly or Quarterly', 'WordPress maintenance and speed care for business sites. Backups, safe updates and security checks. $120 a month or $250 every 3 months.', 'wordpress maintenance plan,wordpress maintenance services,wordpress speed optimization,website maintenance' ),
-		array( 'services/rebuild', 'Rebuild or move', 'page-rebuild', 'New Website or Fix? WooCommerce to Shopify Moves', 'Do you need a new website or just a fix? 4 signs each way, plus store builds and WooCommerce to Shopify moves from $1,500.', 'do i need a new website,woocommerce to shopify migration,website redesign or fix,shopify store build' ),
-		array( 'about', 'About', 'page-about', 'About Sharifu: WordPress and WooCommerce Developers', 'Meet Sharif and Monisha, the 2 WordPress and WooCommerce specialists behind Sharifu. Based in Doha, working with US businesses.', 'wordpress developer,woocommerce developer,wordpress specialist' ),
-		array( 'contact', 'Contact', 'page-contact', 'Contact a WordPress Developer: Free Website Audit', 'Need WordPress help? Send your website link and one line about what bothers you. No passwords. We reply within 1 business day.', 'hire a wordpress developer,wordpress help,contact wordpress developer' ),
+		array( 'approach', 'Approach', 'page-approach', 'Free Website Audit: The 5 Checks We Run on WordPress', 'Get a free website audit for your WordPress or WooCommerce site. We check 5 things, then send written findings and your top 5 fixes in 5 working days.', 'free website audit,wordpress website audit,website audit for small business,woocommerce audit' ),
+		array( 'services', 'Services', 'page-services', 'WordPress Services: Fix, Care and Rebuild for WooCommerce', 'WordPress services for US businesses: repair, speed, monthly maintenance and WooCommerce store builds. Fixed prices, written before we start.', 'wordpress services,woocommerce services,wordpress help for small business,wordpress support' ),
+		array( 'services/fix', 'Fix', 'page-fix', 'WordPress Site Not Working? We Fix Forms, Checkout, Hacks', 'WordPress site not working? Checkout failing or form emails missing? We find the cause and fix it. Fix sprint $450, price written before we start.', 'wordpress site not working,fix woocommerce checkout,wordpress repair,hacked wordpress site' ),
+		array( 'services/care', 'Speed and care', 'page-care', 'WordPress Maintenance Plans: Monthly or Quarterly', 'Our WordPress maintenance plan covers backups, safe updates, speed and security checks. $120 a month or $250 every 3 months.', 'wordpress maintenance plan,wordpress maintenance services,wordpress speed optimization,website maintenance' ),
+		array( 'services/rebuild', 'Rebuild or move', 'page-rebuild', 'Do I Need a New Website? Fix, Rebuild or Move to Shopify', 'Do I need a new website or just a fix? 4 signs each way, plus store builds and WooCommerce to Shopify moves from $1,500.', 'do i need a new website,woocommerce to shopify migration,website redesign or fix,shopify store build' ),
+		array( 'about', 'About', 'page-about', 'WordPress Developer and WooCommerce Specialists, Sharifu', 'Meet Sharif, the WordPress developer, and Monisha, co-founder. Two WooCommerce specialists in Doha working with US businesses.', 'wordpress developer,woocommerce developer,wordpress specialist' ),
+		array( 'contact', 'Contact', 'page-contact', 'Hire a WordPress Developer: Free Website Audit, Sharifu', 'Hire a WordPress developer who replies within 1 business day. Send your website link and one line about what bothers you. No passwords.', 'hire a wordpress developer,wordpress help,contact wordpress developer' ),
 		array( 'privacy', 'Privacy policy', 'page-privacy', 'Privacy Policy, Sharifu', 'What sharifu.com collects when you use the site or the audit form, why, and how to have it removed.', '' ),
 	);
 }

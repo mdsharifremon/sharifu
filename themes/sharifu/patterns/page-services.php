@@ -11,15 +11,15 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:group {"className":"sh-page-hero__inner","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-page-hero__inner"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">WordPress and WooCommerce services</p>
+<p class="is-style-eyebrow">Our services</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">WordPress and WooCommerce help, <strong>starting from what you are seeing.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">WordPress services and WooCommerce help, <strong>starting from what you are seeing.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">You do not have to know what is wrong or what to ask for. We cover WordPress repair, speed, monthly maintenance and store builds, and every job starts with a free diagnosis.</p>
+<p class="sh-lead">You do not have to know what is wrong or what to ask for. Our WordPress and WooCommerce services cover repair, speed, monthly maintenance and store builds, and every job starts with a free diagnosis.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -46,11 +46,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Which problem sounds like <strong>your website?</strong></h2>
+<h2 class="wp-block-heading">Which of our WordPress services <strong>fits your website?</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Pick the line that sounds like yours.</p>
+<p class="sh-lead">Pick the problem that sounds like yours.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

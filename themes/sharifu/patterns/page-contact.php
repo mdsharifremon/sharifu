@@ -19,7 +19,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">Tell us what your website is doing and we tell you what it needs, even if the answer is nothing. Send a link and one line, and we reply within 1 business day. The first <a href="/approach/">website audit</a> is free.</p>
+<p class="sh-lead">Hire a WordPress developer who tells you what your website needs, even if the answer is nothing. Send a link and one line, and we reply within 1 business day. The first <a href="/approach/">website audit</a> is free.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -76,7 +76,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">2 people. <strong>Write to either of us.</strong></h2>
+<h2 class="wp-block-heading">Hire a WordPress developer. <strong>Write to either of us.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:group {"className":"sh-person","layout":{"type":"default"}} -->
@@ -197,6 +197,18 @@
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
 <p>Not for the first look. For paid work we ask for a separate login that you can remove afterwards.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">What should I send when I ask for WordPress help?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Your website address and one line about what is wrong. If it is about Google, add what <a href="https://search.google.com/search-console/about" target="_blank" rel="noopener">Google Search Console</a> shows. No passwords.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item -->

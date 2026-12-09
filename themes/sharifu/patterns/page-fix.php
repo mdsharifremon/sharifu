@@ -19,7 +19,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">A contact form that stopped sending, a WooCommerce checkout that fails, or a site that broke after an update. We find the real cause, fix it, and show you what it was.</p>
+<p class="sh-lead">A contact form that stopped sending, a WooCommerce checkout that fails, or a site that broke after an update. A WordPress site not working costs you orders every day. We find the real cause, fix it, and show you what it was.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"sh-actions"} -->
@@ -42,11 +42,11 @@
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">Signs you need WordPress repair</p>
+<p class="is-style-eyebrow">WordPress site not working? Common signs</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Something is wrong, <strong>and it costs you.</strong></h2>
+<h2 class="wp-block-heading">WordPress site not working? <strong>It costs you.</strong></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
@@ -195,7 +195,7 @@
 <!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__body"><!-- wp:group {"className":"is-style-card sh-page-offer","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-card sh-page-offer"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Fix and speed sprint</h3>
+<h3 class="wp-block-heading">WordPress repair: fix and speed sprint</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-fits"} -->
@@ -265,6 +265,18 @@
 <!-- wp:accordion {"autoclose":true} -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
 <div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">What should I do when my WordPress site is not working?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Do not keep updating plugins to see what happens, because that often makes it worse. Send us your link and what customers see. We find the cause on a copy of your site where possible, then give you one fixed price in writing before we change anything. A WordPress site not working is usually one of a few causes: a plugin conflict, a failed update, a server limit or a hack.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
 <h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Why is my WooCommerce checkout not working?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
 <!-- /wp:accordion-heading -->
 
@@ -294,7 +306,7 @@
 
 <!-- wp:accordion-panel -->
 <div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
-<p>Yes. Hack cleanup is priced separately from the $450 sprint, because every hack is different. Send your link. We tell you what we see and give one fixed price in writing before we touch anything.</p>
+<p>Yes. Hack cleanup is priced separately from the $450 sprint, because every hack is different. Send your link. We tell you what we see and give one fixed price in writing before we touch anything. WordPress publishes its own <a href="https://developer.wordpress.org/advanced-administration/security/hardening/" target="_blank" rel="noopener">hardening guide</a>, and we follow it.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:accordion-panel --></div>
 <!-- /wp:accordion-item -->

@@ -15,7 +15,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">WordPress and WooCommerce specialists: <strong>the 2 people behind your website.</strong></h1>
+<h1 class="wp-block-heading sh-page-hero__title">A WordPress developer and a co-founder: <strong>the 2 people behind your website.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
@@ -50,7 +50,11 @@
 
 <!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split__body"><!-- wp:paragraph -->
-<p>Too many owners get sold work their website does not need. So we check first, explain in plain English, and only take on work that makes a real difference.</p>
+<p>Too many owners get sold work their website does not need. So our WordPress developer checks first, explains in plain English, and only takes on work that makes a real difference.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We follow published guidance, such as Google's <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener">SEO starter guide</a>, instead of tricks.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -143,6 +147,58 @@
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-faq","layout":{"type":"constrained"},"anchor":"faq"} -->
+<section class="wp-block-group alignfull sh-sec sh-faq" id="faq"><!-- wp:group {"className":"sh-faq__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__inner"><!-- wp:group {"className":"sh-faq__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">About us</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":"sh-faq__title"} -->
+<h2 class="wp-block-heading sh-faq__title">Questions about <strong>Sharifu</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:accordion {"autoclose":true} -->
+<div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Who is Sharifu?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Sharifu is a 2 person team that fixes, looks after and builds WordPress and WooCommerce websites for US online stores and service businesses. Sharif is the WordPress developer. Monisha leads sales, marketing and content.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Where is Sharifu based?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>In Doha, Qatar. We work with US businesses in writing and on scheduled calls, so you always have a record of what was agreed.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Can I hire a WordPress developer for one small job?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Yes. A <a href="/services/fix/">fix sprint</a> is a single job at a fixed price, and the <a href="/approach/">website audit</a> is free.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item --></div>
+<!-- /wp:accordion --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 
