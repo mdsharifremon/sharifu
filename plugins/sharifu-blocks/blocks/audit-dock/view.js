@@ -3,9 +3,9 @@
    Runs on DOMContentLoaded, so deferred GSAP files have already run. */
 ( function () {
 	function init() {
-		var dock = document.querySelector( '.sh-dock:not(.is-editor)' );
+		var dock = document.querySelector( '.sh-dock:not(.is-editor):not([data-inline])' );
 		if ( ! dock ) {
-			return;
+			return; // no dock, or "stay in place": the form just shows where it is.
 		}
 		var gsap = window.gsap;
 		var Flip = window.Flip;
@@ -19,6 +19,7 @@
 		var closeBtn = dock.querySelector( '.sh-dock__close' );
 		var inline = dock.querySelector( '.sh-dock__inline' );
 		var openHash = dock.dataset.openHash || '';
+		var openPath = ( dock.dataset.openPath || '' ).replace( /\/$/, '' );
 		var triggerWrap = dock.dataset.trigger ? document.querySelector( dock.dataset.trigger ) : null;
 
 		/* Build the floating element around the chosen button (or a new one). */
@@ -174,20 +175,20 @@
 		document.addEventListener( 'keydown', function ( e ) { if ( e.key === 'Escape' ) { closePanel(); } } );
 		document.addEventListener( 'sh-dock:open', function ( e ) { openPanel( e.detail && e.detail.opener, e.detail ); } );
 
-		/* Links to the form section open the panel instead. */
-		if ( openHash ) {
-			document.addEventListener( 'click', function ( e ) {
-				var a = e.target.closest( 'a[href]' );
-				if ( ! a || a === openEl || panel.contains( a ) || a.hash !== openHash ) {
-					return;
-				}
-				if ( a.pathname.replace( /\/$/, '' ) !== location.pathname.replace( /\/$/, '' ) || a.host !== location.host ) {
-					return;
-				}
+		/* Links to the form section (#start on this page) or to the contact page open the panel instead.
+		   The contact page stays a real page: it is what opens when scripts fail or the link is shared. */
+		document.addEventListener( 'click', function ( e ) {
+			var a = e.target.closest && e.target.closest( 'a[href]' );
+			if ( ! a || a === openEl || panel.contains( a ) || a.host !== location.host || e.ctrlKey || e.metaKey || e.shiftKey ) {
+				return;
+			}
+			var path = a.pathname.replace( /\/$/, '' );
+			var here = path === location.pathname.replace( /\/$/, '' );
+			if ( ( openHash && here && a.hash === openHash ) || ( openPath && path === openPath && ! a.hash ) ) {
 				e.preventDefault();
 				openPanel( a );
-			} );
-		}
+			}
+		} );
 
 		window.addEventListener( 'resize', function () {
 			if ( slot && ! docked && ! open ) {

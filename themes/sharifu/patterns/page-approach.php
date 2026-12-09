@@ -1,0 +1,227 @@
+<?php
+/**
+ * Title: Page: Approach
+ * Slug: sharifu/page-approach
+ * Categories: sharifu-pages
+ * Description: The 5 checks: what we look at, what you get, what we need from you.
+ * Post Types: page
+ * Inserter: yes
+ */
+?>
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Our approach</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
+<h1 class="wp-block-heading sh-page-hero__title">5 checks <strong>before we recommend anything.</strong></h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"sh-lead"} -->
+<p class="sh-lead">Most website problems are quiet. So we do not guess. We check the same 5 things on every site, then tell you what we found, in plain English.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"className":"sh-actions"} -->
+<div class="wp-block-buttons sh-actions"><!-- wp:button {"className":"sh-btn-chat sh-dock-trigger"} -->
+<div class="wp-block-button sh-btn-chat sh-dock-trigger"><a class="wp-block-button__link wp-element-button" href="/contact/">Get a free audit</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/services/">See what it costs</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:paragraph {"className":"sh-assure"} -->
+<p class="sh-assure">Free audit. No passwords. If your site is healthy, we will tell you.</p>
+<!-- /wp:paragraph --></section>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"sharifu/fundamentals"} /-->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">What you get</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">A written answer, <strong>not a sales pitch.</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"sh-lead"} -->
+<p class="sh-lead">No packages and no upsells. The checks decide what is worth doing, and you see why.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-checks"} -->
+<ul class="wp-block-list is-style-checks"><!-- wp:list-item -->
+<li>Up to 3 pages checked against the 5 fundamentals</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Written findings and the top 5 fixes, within 5 working days</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>What is strong, what is weak, and what to fix first</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>If something needs work, one fixed price in writing. You can say no.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>In return for the free audit, we ask for a short, honest review</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">What we need from you</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Your link and <strong>one line.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-checks"} -->
+<ul class="wp-block-list is-style-checks"><!-- wp:list-item -->
+<li>Your website address</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>One line about what you have noticed</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>No passwords for the first look</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>For paid work, a separate login that you can remove afterwards</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-band","backgroundColor":"deep","textColor":"white","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-band has-white-color has-deep-background-color has-text-color has-background"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">If nothing is wrong</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"textColor":"white"} -->
+<h2 class="wp-block-heading has-white-color has-text-color">If nothing needs fixing, <strong>we say so.</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"sh-lead","textColor":"on-deep"} -->
+<p class="sh-lead has-on-deep-color has-text-color">You should not pay to fix something that works. If your site is healthy, we tell you, and the audit costs you nothing.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"className":"sh-actions"} -->
+<div class="wp-block-buttons sh-actions"><!-- wp:button {"className":"sh-btn-chat sh-dock-trigger"} -->
+<div class="wp-block-button sh-btn-chat sh-dock-trigger"><a class="wp-block-button__link wp-element-button" href="/contact/">Get a free audit</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></section>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"sharifu/case-proof"} /-->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-faq","layout":{"type":"constrained"},"anchor":"faq"} -->
+<section class="wp-block-group alignfull sh-sec sh-faq" id="faq"><!-- wp:group {"className":"sh-faq__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__inner"><!-- wp:group {"className":"sh-faq__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Common questions</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":"sh-faq__title"} -->
+<h2 class="wp-block-heading sh-faq__title">Before you <strong>ask for an audit</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:accordion {"autoclose":true} -->
+<div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Is this an automated scan?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>No. Sharif checks your site himself and tests it the way a customer uses it: the forms, the checkout and the pages on a phone. Tools help with measuring, but a person reads the results.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">How long does it take?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>We reply to your first message within 1 business day. You get written findings and the top 5 fixes within 5 working days.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do I have to hire you afterwards?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>No. The findings are yours. Hand them to your own developer, or ask us for a fixed price. You can say no.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">What does it cost?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>The audit is free. In return we ask for a short, honest review. If you want us to fix things, a fix and speed sprint is $450, and every price is written down before we start.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do you need my passwords?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Not for the first look. For paid work we ask for a separate login that you can remove afterwards.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">My site is not on WordPress.</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Send it anyway. We also build Shopify stores and move stores to it. We will say plainly if your problem is one we should not take on.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item --></div>
+<!-- /wp:accordion --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"sharifu/start"} /-->

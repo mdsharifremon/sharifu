@@ -70,11 +70,11 @@ add_action(
 );
 
 /**
- * Homepage section styles and the small script that draws the line between the 5 fundamentals.
- * Loaded only where the sections are used (the front page for now; inner pages join in Phase 5).
+ * Section styles, GSAP and the script that draws the line between the 5 fundamentals.
+ * Loaded where the sections are used: the front page, pages built from the page patterns, and the 404 page.
  */
 function sharifu_uses_sections() {
-	return is_front_page();
+	return is_front_page() || is_page() || is_404();
 }
 
 add_action(
@@ -143,5 +143,8 @@ add_action(
 	'init',
 	static function () {
 		register_block_pattern_category( 'sharifu', array( 'label' => __( 'Sharifu sections', 'sharifu' ) ) );
+		register_block_pattern_category( 'sharifu-pages', array( 'label' => __( 'Sharifu pages', 'sharifu' ) ) );
 	}
 );
+
+require_once __DIR__ . '/inc/schema.php';

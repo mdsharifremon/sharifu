@@ -256,7 +256,7 @@
 	} );
 
 	/* ---------- services: cards rise together ---------- */
-	var cards = $$( '.sh-offer, .sh-cards > .is-style-card' );
+	var cards = $( '.sh-offer, .sh-cards > .is-style-card, .sh-page-offer' );
 	if ( cards.length ) {
 		gsap.set( cards, { y: 60, opacity: 0 } );
 		ST.batch( cards, { start: 'top 88%', once: true, onEnter: function ( batch ) {
@@ -292,6 +292,35 @@
 			stack.classList.remove( 'is-stacked' );
 			items.forEach( function ( item ) { gsap.set( item, { clearProps: 'all' } ); item.style.removeProperty( '--i' ); } );
 		};
+	} );
+
+	/* ---------- inner pages: hero lines rise from a mask, then the rest follows ---------- */
+	var pageHero = $( '.sh-page-hero' );
+	var pageTitle = pageHero && $( '.sh-page-hero__title', pageHero );
+	if ( pageTitle ) {
+		pageTitle.setAttribute( 'aria-label', pageTitle.textContent );
+		// One masked line for the plain part, one for the <strong> part.
+		var strong = $( 'strong', pageTitle );
+		var lead = strong ? pageTitle.innerHTML.slice( 0, pageTitle.innerHTML.indexOf( '<strong' ) ).trim() : pageTitle.innerHTML;
+		var lines = strong ? [ lead, strong.outerHTML ] : [ lead ];
+		pageTitle.innerHTML = lines.filter( Boolean ).map( function ( l ) { return '<span class="sh-line" aria-hidden="true"><span>' + l + '</span></span>'; } ).join( ' ' );
+		var after = $( ':scope > :not(.sh-page-hero__title)', pageHero ).concat( $( '.sh-contact__text > :not(.sh-page-hero__title), .sh-contact > .sh-dock, .sh-prose > :not(.sh-page-hero__title)', pageHero ) ).filter( function ( el ) { return ! el.matches( '.sh-contact, .sh-prose, .sh-contact__text' ); } );
+		gsap.timeline( { defaults: { ease: 'expo.out' } } )
+			.from( $( '.sh-line > span', pageTitle ), { yPercent: 110, duration: 1.2, stagger: 0.12, clearProps: 'all' }, 0.1 )
+			.from( after.slice( 0, 8 ), { y: 30, opacity: 0, duration: 1, stagger: 0.08, clearProps: 'all' }, 0.45 );
+	}
+
+	/* ---------- inner pages: two column sections slide in ---------- */
+	$( '.sh-split' ).forEach( function ( split ) {
+		var parts = $( ':scope > *', split );
+		gsap.from( parts, { y: 50, opacity: 0, duration: 1.1, ease: 'expo.out', stagger: 0.15, clearProps: 'all', scrollTrigger: { trigger: split, start: 'top 82%', once: true } } );
+		var rows = $( '.sh-split__body li, .sh-before-after tbody tr', split );
+		if ( rows.length ) {
+			gsap.from( rows, { x: -20, opacity: 0, duration: 0.7, ease: 'power3.out', stagger: 0.07, clearProps: 'all', scrollTrigger: { trigger: split, start: 'top 70%', once: true } } );
+		}
+	} );
+	$( '.sh-band' ).forEach( function ( band ) {
+		gsap.from( $( ':scope > *', band ), { y: 40, opacity: 0, duration: 1.1, ease: 'expo.out', stagger: 0.12, clearProps: 'all', scrollTrigger: { trigger: band, start: 'top 80%', once: true } } );
 	} );
 
 	/* ---------- footer wordmark rises ---------- */

@@ -17,6 +17,8 @@ $sharifu_wrapper = get_block_wrapper_attributes(
 		'class'          => 'sh-dock',
 		'data-trigger'   => $attributes['trigger'],
 		'data-open-hash' => $attributes['openHash'],
+		'data-open-path' => $attributes['openPath'] ?? '',
+		'data-inline'    => empty( $attributes['stayInline'] ) ? null : '1',
 	)
 );
 ?>

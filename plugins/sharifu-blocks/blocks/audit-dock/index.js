@@ -20,6 +20,13 @@
 					el( c.PanelBody, { title: __( 'Behaviour', 'sharifu-blocks' ) },
 						text( 'trigger', __( 'Button that becomes the floating pill', 'sharifu-blocks' ), __( 'CSS selector, e.g. .sh-dock-trigger (add that class to a Button block).', 'sharifu-blocks' ) ),
 						text( 'openHash', __( 'Links that open the form', 'sharifu-blocks' ), __( 'Links ending in this hash open the panel, e.g. #start.', 'sharifu-blocks' ) ),
+						text( 'openPath', __( 'Page links that open the form', 'sharifu-blocks' ), __( 'Links to this path open the panel instead of the page, e.g. /contact/. Leave empty to turn off.', 'sharifu-blocks' ) ),
+						el( c.ToggleControl, {
+							label: __( 'Stay in place', 'sharifu-blocks' ),
+							help: __( 'Show the form where it is, with no floating button. Use this on the contact page.', 'sharifu-blocks' ),
+							checked: !! a.stayInline, __nextHasNoMarginBottom: true,
+							onChange: function ( v ) { props.setAttributes( { stayInline: v } ); }
+						} ),
 						text( 'buttonText', __( 'Button text shown here when the form is docked', 'sharifu-blocks' ) ),
 						text( 'closeLabel', __( 'Close button label', 'sharifu-blocks' ) )
 					)

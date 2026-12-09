@@ -340,3 +340,94 @@
 	.sh-how__step { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: .5rem; }
 	.sh-how__step p:not(.sh-how__num) { margin-inline: auto; }
 }
+
+/* ==========================================================================
+   Inner pages (Approach, Services, Fix, Care, About, Contact, Privacy, 404).
+   Same tokens and sections as the homepage; these are the few page-level pieces.
+   ========================================================================== */
+.sh-page-hero { padding-block: clamp(3rem, 7vw, 6.5rem) var(--wp--preset--spacing--70); background: radial-gradient(ellipse 70% 70% at 80% 10%, transparent, var(--wp--preset--color--paper) 72%), radial-gradient(circle, #D3CFC1 1px, transparent 1.5px) 0 0 / 28px 28px; }
+.sh-page-hero > * { max-width: 62rem; margin-inline: 0 auto !important; }
+.sh-page-hero__title { margin-top: 1.25rem !important; font-size: var(--wp--preset--font-size--display); font-weight: 700; letter-spacing: -.05em; line-height: 1.02; }
+.sh-page-hero__title strong { display: block; }
+.sh-page-hero__title .sh-line { display: block; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+.sh-page-hero__title .sh-line > span { display: block; }
+.sh-page-hero .sh-lead { margin-top: 1.5rem !important; }
+
+/* Two columns: sticky heading left, content right. */
+.sh-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.sh-split > * { margin: 0; }
+.sh-split__head { display: grid; gap: 1.1rem; position: sticky; top: 7rem; }
+.sh-split__head > * { margin: 0; }
+.sh-split__head h2 strong { display: block; }
+.sh-split__body { display: grid; gap: 1.5rem; }
+.sh-split__body > * { margin: 0; }
+.sh-split__body > p:not([class]) { font-size: 1.2rem; line-height: 1.6; }
+.sh-split__body .is-style-checks li { margin-bottom: .9rem; font-size: 1.1rem; }
+.sh-split__body .is-style-lines li { font-size: 1.1rem; }
+.sh-split__body .is-style-lines li:last-child { border-bottom: 1px solid var(--wp--preset--color--line); }
+.sh-split-sec--tint { background: var(--wp--preset--color--white); }
+
+/* "What are you seeing?" rows: link left, label right, arrow on hover. */
+.sh-symptoms li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1.15rem 0; }
+.sh-symptoms a { font: 600 clamp(1.1rem, 1.8vw, 1.35rem)/1.3 var(--wp--preset--font-family--heading); color: var(--wp--preset--color--primary); text-decoration: none; }
+.sh-symptoms a::after { content: " \2192"; display: inline-block; transition: translate .35s cubic-bezier(.25,.46,.45,.94); }
+.sh-symptoms a:hover::after, .sh-symptoms a:focus-visible::after { translate: .35rem 0; }
+.sh-symptoms span { flex: none; font-size: .85rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--wp--preset--color--soft); }
+.sh-404 .sh-symptoms { max-width: 40rem; margin-top: 2.5rem !important; }
+
+/* Before and after table (reuses the compare table style). */
+.wp-block-table.sh-before-after table { min-width: 0; table-layout: fixed; }
+.wp-block-table.sh-before-after :is(th, td) { width: 50%; }
+.wp-block-table.sh-before-after td:first-child { color: var(--wp--preset--color--soft); }
+.wp-block-table.sh-before-after td:last-child { font-weight: 600; color: var(--wp--preset--color--primary); }
+
+/* A single price card on a service page. */
+.sh-page-offer { display: grid; gap: 1.1rem; }
+.sh-page-offer > * { margin: 0; }
+.sh-page-offer .sh-fits { min-height: 0; margin-top: -.5rem !important; }
+.sh-offer-note { font-size: .95rem; font-weight: 600; color: var(--wp--preset--color--primary); }
+
+/* Dark band with one message. */
+.sh-band { text-align: center; }
+.sh-band > * { margin-inline: auto !important; max-width: 48rem; }
+.sh-band h2 strong { display: block; color: var(--wp--preset--color--warn); }
+.sh-band .sh-lead { margin-top: 1.25rem !important; }
+.sh-band .sh-actions { justify-content: center; }
+
+/* One case on its own: no stacking, normal height. */
+.sh-cases--single .sh-case { position: relative; top: auto; }
+.sh-work .is-style-text-link { margin-top: 2rem !important; }
+.sh-speed .sh-head { margin-bottom: 1.5rem; }
+
+/* Contact: text left, the form right (shown in place, no popup). */
+.sh-contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; max-width: none !important; }
+.sh-contact > * { margin: 0; }
+.sh-contact__text > * { margin: 0; }
+.sh-contact__text { display: grid; gap: 1.25rem; }
+.sh-contact__steps { margin-top: 1rem !important; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 1rem; }
+.sh-contact__steps li { counter-increment: s; position: relative; padding-left: 3rem; font-size: 1.05rem; }
+.sh-contact__steps li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: .05em; font: 700 .9rem/1.6 var(--wp--preset--font-family--heading); color: var(--wp--preset--color--accent); }
+.sh-contact__facts li { font-size: .98rem; }
+.sh-contact .sh-dock { border-radius: 1.75rem; box-shadow: 0 30px 60px -30px rgba(14, 20, 40, .35); }
+.sh-contact .sh-dock__head h3 { margin: 0 0 1rem; font-size: 1.6rem; }
+
+/* Privacy: one readable column. */
+.sh-prose { max-width: 46rem !important; }
+.sh-prose > * { margin: 0; }
+.sh-prose > * + * { margin-top: 1.1rem; }
+.sh-prose h2 { margin-top: 2.75rem; font-size: var(--wp--preset--font-size--heading-md); }
+.sh-prose ul { padding-left: 1.2rem; }
+.sh-prose li + li { margin-top: .5rem; }
+.sh-prose__date { margin-top: 1rem !important; font-size: .9rem; color: var(--wp--preset--color--soft); }
+
+@media (max-width: 60rem) {
+	.sh-split, .sh-contact { grid-template-columns: minmax(0, 1fr); }
+	.sh-split__head { position: static; }
+}
+@media (max-width: 48rem) {
+	.sh-page-hero > * { margin-inline: auto !important; }
+	.sh-split__body, .sh-contact__text ol, .sh-contact__text ul, .sh-symptoms, .sh-prose, .sh-contact .sh-dock { text-align: left; }
+	.sh-split__head > * { margin-inline: auto; }
+	.sh-symptoms li { flex-direction: column; gap: .3rem; }
+	.sh-prose { text-align: left; }
+}
