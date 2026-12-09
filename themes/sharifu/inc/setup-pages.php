@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SHARIFU_PAGES_VERSION = '3';
+const SHARIFU_PAGES_VERSION = '4';
 const SHARIFU_SEO_VERSION = '2';
 
 /**
