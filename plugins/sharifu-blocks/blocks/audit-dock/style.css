@@ -25,7 +25,8 @@
 .sh-dock__inline { min-height: 4rem; padding-inline: 2.5rem; font-size: 1.15rem; background: var(--sh-accent); }
 .sh-dock__inline:hover { background: #fff; color: var(--sh-primary); }
 .sh-dock-slot { display: inline-block; }
-.sh-dock-cta { position: relative; z-index: 50; }
+.sh-dock-cta { position: relative; }
+.sh-dock-cta.is-docked { z-index: 50; } /* only the docked icon sits above the sticky header (z 30); the inline hero button stays below it */
 .sh-dock-cta > .sh-dock__panel { display: none; }
 .sh-dock-cta.is-docked, .sh-dock-cta.is-open { position: fixed; right: 1.25rem; bottom: 1.25rem; }
 .sh-dock-cta.is-docked { width: 3.75rem; height: 3.75rem; border-radius: 50%; box-shadow: 0 1rem 2rem rgb(11 27 69 / .25); }
