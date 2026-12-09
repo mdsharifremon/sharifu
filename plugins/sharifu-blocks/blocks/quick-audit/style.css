@@ -1,0 +1,9 @@
+/* Quick audit form. */
+.sh-quick { box-sizing: border-box; display: grid; gap: .6rem; padding: 2rem; background: var(--wp--preset--color--paper, #F6F5F1); border: 1px solid var(--wp--preset--color--line, #E2E0D8); border-radius: 1.75rem; }
+.sh-quick h3 { margin: 0 0 .5rem; }
+.sh-quick label { font-weight: 600; font-size: .9rem; }
+.sh-quick input { box-sizing: border-box; width: 100%; min-height: 3rem; padding: .6rem .85rem; font: inherit; color: inherit; background: #fff; border: 1.5px solid #8A93AD; border-radius: .65rem; }
+.sh-quick input:focus-visible { outline: 3px solid rgb(36 80 230 / .35); outline-offset: 1px; border-color: var(--wp--preset--color--accent, #2450E6); }
+.sh-quick input:user-invalid { border-color: #B42318; }
+.sh-quick .sh-quick__btn { margin-top: .6rem; min-height: 3.25rem; cursor: pointer; }
+.sh-quick p { margin: 0; font-size: .85rem; color: var(--wp--preset--color--soft, #4B5576); }

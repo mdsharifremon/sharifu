@@ -1,0 +1,7 @@
+/* Editor only: show both audience texts and the switch labels. */
+.sh-assess__texts { grid-column: 2; display: grid; gap: .15rem; font-size: .83rem; line-height: 1.4; color: var(--sh-soft, #4B5576); }
+.sh-assess__alt { opacity: .65; font-style: italic; }
+.sh-assess__alt::before { content: "B: "; }
+.sh-assess__switch .sh-assess__tab { border-radius: .55rem; padding: .4rem .8rem; font-size: .85rem; font-weight: 600; color: var(--sh-primary, #0B1B45); }
+.sh-assess__switch .sh-assess__tab.is-on { background: var(--sh-primary, #0B1B45); color: #fff; }
+.sh-assess .block-editor-inner-blocks .sh-assess__item { margin: 0; }

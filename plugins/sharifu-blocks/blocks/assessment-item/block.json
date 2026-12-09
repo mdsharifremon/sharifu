@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sharifu/assessment-item",
+	"version": "0.1.0",
+	"title": "Assessment item",
+	"category": "design",
+	"icon": "marker",
+	"parent": [ "sharifu/assessment-card" ],
+	"description": "One check in an assessment card: name, status and a line of text for each audience.",
+	"textdomain": "sharifu-blocks",
+	"attributes": {
+		"name": { "type": "string", "default": "" },
+		"status": { "type": "string", "enum": [ "ok", "warn" ], "default": "ok" },
+		"statusLabel": { "type": "string", "default": "Healthy" },
+		"textA": { "type": "string", "default": "" },
+		"textB": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "reusable": false },
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

@@ -3,9 +3,264 @@
 	"version": 3,
 	"settings": {
 		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"viewport": {
+			"mobile": "48rem",
+			"tablet": "60rem"
+		},
 		"layout": {
 			"contentSize": "76rem",
 			"wideSize": "76rem"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"palette": [
+				{ "slug": "primary", "name": "Primary (navy)", "color": "#0B1B45" },
+				{ "slug": "accent", "name": "Accent (blue)", "color": "#2450E6" },
+				{ "slug": "deep", "name": "Deep", "color": "#081232" },
+				{ "slug": "tint", "name": "Tint", "color": "#EEF2FE" },
+				{ "slug": "white", "name": "White", "color": "#FFFFFF" },
+				{ "slug": "paper", "name": "Paper", "color": "#F6F5F1" },
+				{ "slug": "ink", "name": "Text (ink)", "color": "#0E1630" },
+				{ "slug": "soft", "name": "Soft text", "color": "#4B5576" },
+				{ "slug": "line", "name": "Line", "color": "#E2E0D8" },
+				{ "slug": "on-deep", "name": "Text on deep", "color": "#C3CDF2" },
+				{ "slug": "sky", "name": "Sky (accent on deep)", "color": "#7C99FF" },
+				{ "slug": "sky-light", "name": "Sky light (highlight on deep)", "color": "#8EA6FF" },
+				{ "slug": "warn", "name": "Warning", "color": "#FFC53D" },
+				{ "slug": "ok", "name": "OK", "color": "#0B8F6C" },
+				{ "slug": "case-1", "name": "Case tone 1", "color": "#1D155C" },
+				{ "slug": "case-2", "name": "Case tone 2", "color": "#7E1E1E" },
+				{ "slug": "case-3", "name": "Case tone 3", "color": "#2F5D5F" },
+				{ "slug": "case-4", "name": "Case tone 4", "color": "#1B1B1F" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": false,
+			"fontFamilies": [
+				{
+					"slug": "body",
+					"name": "Inter",
+					"fontFamily": "Inter, system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Inter",
+							"fontStyle": "normal",
+							"fontWeight": "400 600",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/inter-latin-var.woff2" ]
+						}
+					]
+				},
+				{
+					"slug": "heading",
+					"name": "Inter Tight",
+					"fontFamily": "\"Inter Tight\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Inter Tight",
+							"fontStyle": "normal",
+							"fontWeight": "600 800",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/inter-tight-latin-var.woff2" ]
+						}
+					]
+				},
+				{
+					"slug": "brand",
+					"name": "Outfit (logo)",
+					"fontFamily": "Outfit, \"Inter Tight\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Outfit",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/outfit-latin-700.woff2" ]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "x-small", "name": "Extra small", "size": "0.8rem" },
+				{ "slug": "small", "name": "Small", "size": "0.9rem" },
+				{ "slug": "medium", "name": "Body", "size": "1.0625rem" },
+				{ "slug": "large", "name": "Lead", "size": "1.25rem" },
+				{ "slug": "x-large", "name": "Card title", "size": "1.4rem" },
+				{ "slug": "xx-large", "name": "Step title", "size": "clamp(1.5rem, 2.4vw, 2rem)" },
+				{ "slug": "price", "name": "Price", "size": "2.6rem" },
+				{ "slug": "stat", "name": "Number", "size": "clamp(2.2rem, 4vw, 3.2rem)" },
+				{ "slug": "heading-md", "name": "Heading medium", "size": "clamp(1.9rem, 3.2vw, 2.7rem)" },
+				{ "slug": "heading-lg", "name": "Section heading", "size": "clamp(2.4rem, 5.4vw, 4.25rem)" },
+				{ "slug": "display", "name": "Page heading", "size": "clamp(2.5rem, 5vw, 4.25rem)" },
+				{ "slug": "display-xl", "name": "Closing heading", "size": "clamp(2.8rem, 7vw, 6rem)" },
+				{ "slug": "wordmark", "name": "Wordmark", "size": "clamp(5rem, 24vw, 20rem)" }
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"units": [ "px", "rem", "em", "%", "vw", "vh" ],
+			"spacingSizes": [
+				{ "slug": "20", "name": "2XS", "size": "0.5rem" },
+				{ "slug": "30", "name": "XS", "size": "1rem" },
+				{ "slug": "40", "name": "S", "size": "1.5rem" },
+				{ "slug": "50", "name": "M", "size": "2rem" },
+				{ "slug": "60", "name": "L", "size": "clamp(2.5rem, 5vw, 4rem)" },
+				{ "slug": "70", "name": "XL", "size": "clamp(3rem, 8vw, 6rem)" },
+				{ "slug": "80", "name": "Section", "size": "clamp(5.5rem, 10vw, 9.5rem)" }
+			]
+		},
+		"shadow": {
+			"defaultPresets": false,
+			"presets": [
+				{ "slug": "card", "name": "Card", "shadow": "0 1.5rem 3rem rgb(11 27 69 / 0.1)" },
+				{ "slug": "float", "name": "Float", "shadow": "0 2rem 4rem rgb(11 27 69 / 0.12)" },
+				{ "slug": "deep", "name": "Deep", "shadow": "0 1rem 2.5rem rgb(11 27 69 / 0.2)" },
+				{ "slug": "button", "name": "Button", "shadow": "0 1rem 2rem rgb(11 27 69 / 0.25)" }
+			]
+		},
+		"border": {
+			"radiusSizes": [
+				{ "slug": "sm", "name": "Small", "size": "0.6rem" },
+				{ "slug": "md", "name": "Medium", "size": "0.9rem" },
+				{ "slug": "lg", "name": "Large", "size": "1.25rem" },
+				{ "slug": "xl", "name": "Card", "size": "1.75rem" },
+				{ "slug": "xxl", "name": "Panel", "size": "2rem" },
+				{ "slug": "pill", "name": "Pill", "size": "99px" }
+			]
 		}
-	}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|paper",
+			"text": "var:preset|color|ink"
+		},
+		"spacing": {
+			"blockGap": "1.5rem",
+			"padding": {
+				"left": "1.25rem",
+				"right": "1.25rem"
+			}
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|body",
+			"fontSize": "var:preset|font-size|medium",
+			"fontWeight": "400",
+			"lineHeight": "1.6",
+			"letterSpacing": "normal"
+		},
+		"elements": {
+			"heading": {
+				"color": { "text": "var:preset|color|primary" },
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "700",
+					"lineHeight": "1.08",
+					"letterSpacing": "-0.025em"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var:preset|font-size|display",
+					"lineHeight": "1",
+					"letterSpacing": "-0.05em"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var:preset|font-size|heading-lg",
+					"lineHeight": "1.02",
+					"letterSpacing": "-0.045em"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var:preset|font-size|x-large",
+					"lineHeight": "1.2"
+				}
+			},
+			"link": {
+				"color": { "text": "currentColor" },
+				":hover": {
+					"color": { "text": "var:preset|color|accent" }
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|primary",
+					"text": "var:preset|color|white"
+				},
+				"border": {
+					"radius": "var:preset|border-radius|pill",
+					"width": "1.5px",
+					"style": "solid",
+					"color": "transparent"
+				},
+				"spacing": {
+					"padding": { "top": "0.8rem", "bottom": "0.8rem", "left": "1.5rem", "right": "1.5rem" }
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|body",
+					"fontSize": "var:preset|font-size|medium",
+					"fontWeight": "600",
+					"lineHeight": "1.3"
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|accent",
+						"text": "var:preset|color|white"
+					}
+				},
+				":focus": {
+					"outline": {
+						"color": "var:preset|color|accent",
+						"offset": "3px",
+						"style": "solid",
+						"width": "3px"
+					}
+				}
+			},
+			"caption": {
+				"typography": { "fontSize": "var:preset|font-size|x-small" },
+				"color": { "text": "var:preset|color|soft" }
+			}
+		},
+		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"color": {
+							"background": "transparent",
+							"text": "var:preset|color|primary"
+						},
+						"border": {
+							"color": "var:preset|color|primary",
+							"width": "1.5px",
+							"style": "solid"
+						},
+						"spacing": {
+							"padding": { "top": "0.8rem", "bottom": "0.8rem", "left": "1.5rem", "right": "1.5rem" }
+						},
+						"css": "& .wp-block-button__link:hover{background-color:var(--wp--preset--color--primary);color:var(--wp--preset--color--white)}"
+					}
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "0.98rem",
+					"fontWeight": "500"
+				}
+			},
+			"core/paragraph": {
+				"typography": { "lineHeight": "1.6" }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Header", "area": "header" },
+		{ "name": "footer", "title": "Footer", "area": "footer" }
+	]
 }

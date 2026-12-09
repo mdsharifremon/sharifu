@@ -1,0 +1,60 @@
+/* Contact dock. Colours come from the theme presets, with fallbacks. */
+.sh-dock, .sh-dock-cta, .sh-dock-scrim {
+	--sh-deep: var(--wp--preset--color--deep, #081232);
+	--sh-primary: var(--wp--preset--color--primary, #0B1B45);
+	--sh-accent: var(--wp--preset--color--accent, #2450E6);
+	--sh-on-deep: var(--wp--preset--color--on-deep, #C3CDF2);
+	--sh-warn: var(--wp--preset--color--warn, #FFC53D);
+}
+.sh-dock { width: 100%; max-width: 34rem; margin-inline: auto; }
+.sh-dock [hidden] { display: none !important; }
+
+/* In place: the form as a dark card (no JavaScript, and in the editor). */
+.sh-dock__panel, .sh-dock-cta .sh-dock__panel { box-sizing: border-box; display: grid; gap: .9rem; padding: clamp(1.25rem, 4vw, 2rem); background: var(--sh-deep); color: #fff; border-radius: 1.25rem; text-align: left; }
+.sh-dock__head { display: flex; justify-content: space-between; align-items: start; gap: 1rem; }
+.sh-dock__head h3 { margin: 0; color: #fff; font-size: 1.4rem; line-height: 1.2; }
+.sh-dock__close { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 1px solid rgb(255 255 255 / .3); border-radius: 50%; background: none; color: #fff; cursor: pointer; }
+.sh-dock__close:hover { background: rgb(255 255 255 / .1); }
+.sh-dock__close svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.sh-dock__body > * { margin-block: 0; }
+.sh-dock__body > * + * { margin-top: .9rem; }
+.sh-dock__body > p { font-size: .85rem; color: var(--sh-on-deep); text-align: center; }
+
+/* With JavaScript: the form moves into the floating element, a button stays here. */
+.sh-dock.is-ready { display: grid; justify-items: center; }
+.sh-dock__inline { min-height: 4rem; padding-inline: 2.5rem; font-size: 1.15rem; background: var(--sh-accent); }
+.sh-dock__inline:hover { background: #fff; color: var(--sh-primary); }
+.sh-dock-slot { display: inline-block; }
+.sh-dock-cta { position: relative; }
+.sh-dock-cta.is-docked { z-index: 50; } /* only the docked icon sits above the sticky header (z 30); the inline hero button stays below it */
+.sh-dock-cta > .sh-dock__panel { display: none; }
+.sh-dock-cta.is-docked, .sh-dock-cta.is-open { position: fixed; right: 1.25rem; bottom: 1.25rem; }
+.sh-dock-cta.is-docked { width: 3.75rem; height: 3.75rem; border-radius: 50%; box-shadow: 0 1rem 2rem rgb(11 27 69 / .25); }
+.sh-dock-cta.is-docked .wp-block-button { width: 100%; height: 100%; }
+.sh-dock-cta.is-docked :is(.wp-block-button__link, .sh-dock-cta__fallback) { width: 100%; height: 100%; min-height: 0; min-width: 0; padding: 0; gap: 0; border-radius: 50%; font-size: 0; }
+.sh-dock-cta.is-open { z-index: 60; width: min(30rem, 100vw - 2.5rem); height: min(46rem, 100dvh - 2.5rem); overflow: hidden; border-radius: 1.75rem; background: var(--sh-deep); box-shadow: 0 2rem 4rem rgb(0 0 0 / .3); }
+.sh-dock-cta.is-open > :not(.sh-dock__panel) { display: none; }
+.sh-dock-cta.is-open > .sh-dock__panel { display: grid; align-content: start; height: 100%; overflow-y: auto; overscroll-behavior: contain; border-radius: 0; }
+.sh-dock-scrim { position: fixed; inset: 0; z-index: 55; background: rgb(8 18 50 / .6); opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; }
+.sh-dock-scrim.is-visible { opacity: 1; visibility: visible; }
+@media (prefers-reduced-motion: reduce) { .sh-dock-scrim { transition: none; } }
+
+/* Gravity Forms inside the dock (its own CSS is turned off to keep pages light). */
+.sh-dock__panel .gform_wrapper { margin: 0; }
+.sh-dock__panel .gform_heading, .sh-dock__panel .gform_required_legend, .sh-dock__panel .gfield_required { display: none; }
+.sh-dock__panel .gform_validation_container, .sh-dock__panel .gfield--type-honeypot, .sh-dock__panel .gform_hidden, .sh-dock__panel .gfield_visibility_hidden { display: none !important; }
+.sh-dock__panel .screen-reader-text, .sh-dock__panel .gform_wrapper .hidden_label .gfield_label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sh-dock__panel .gform_fields { display: grid; gap: .9rem; margin: 0; padding: 0; list-style: none; }
+.sh-dock__panel .gfield { display: grid; gap: .3rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.sh-dock__panel .gfield_label { font-weight: 600; font-size: .9rem; color: #fff; }
+.sh-dock__panel .gfield :is(input, select, textarea) { box-sizing: border-box; width: 100%; min-height: 2.9rem; padding: .65rem .85rem; border: 2px solid #fff; border-radius: .6rem; background: #fff; color: var(--wp--preset--color--ink, #0E1630); font: inherit; font-size: 1rem; }
+.sh-dock__panel .gfield textarea { height: 5rem; min-height: 5rem; resize: vertical; }
+.sh-dock__panel .gfield :is(input, select, textarea):focus-visible { outline: 3px solid var(--sh-warn); outline-offset: 2px; }
+.sh-dock__panel .gfield_error :is(input, select, textarea) { border-color: #FF8A7A; }
+.sh-dock__panel .gfield_validation_message, .sh-dock__panel .gform_validation_errors { color: #FFC2BA; font-size: .85rem; }
+.sh-dock__panel .gform_validation_errors h2 { margin: 0 0 .5rem; font: inherit; color: inherit; }
+.sh-dock__panel .gform_footer { margin: .6rem 0 0; padding: 0; }
+.sh-dock__panel .gform_footer :is(input, button) { width: 100%; min-height: 3.25rem; padding: .8rem 1.5rem; border: 0; border-radius: 99px; background: #fff; color: var(--sh-primary); font-family: inherit; font-size: 1rem; font-weight: 600; line-height: 1.3; cursor: pointer; transition: background-color .2s; }
+.sh-dock__panel .gform_footer :is(input, button):hover { background: var(--sh-warn); }
+.sh-dock__panel .gform_confirmation_message { padding: 1rem; border-radius: .75rem; background: #fff; color: var(--wp--preset--color--ink, #0E1630); }
+.sh-dock__panel .gform_ajax_spinner { width: 1.25rem; margin-left: .5rem; vertical-align: middle; }

@@ -14,6 +14,7 @@ Design source of truth: `design/sharifu-home-v5.html`. Where the plan and that f
 - Keep templates and patterns in files. Site Editor changes are saved in the database and override files, so export them back before editing.
 - Make text, images, links and spacing editable in the editor. Use fluid sizes (clamp, rem, %) for phone, tablet, laptop and desktop.
 - Premium look and mobile + desktop PageSpeed 90+. Load each script and style only where used.
+- Colour slug for body text is `ink` (a `text` slug clashes with core's `has-text-color` class).
 - Forms: Gravity Forms (Sharif owns it), entries later sent to n8n by webhook. Keep field names stable.
 - Use the frontend-design and modern-web-guidance skills if available.
 - Check current WordPress developer docs before using any 7.x feature. Do not guess theme.json keys (schema version 3 in WP 7.1).

@@ -1,0 +1,67 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sharifu/assessment-card",
+	"version": "0.2.0",
+	"title": "Assessment card",
+	"category": "design",
+	"icon": "yes-alt",
+	"description": "A card that lists checks with a status, a two-way audience switch and a before/after score.",
+	"keywords": [
+		"audit",
+		"score",
+		"checklist",
+		"status"
+	],
+	"textdomain": "sharifu-blocks",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Website assessment"
+		},
+		"labelA": {
+			"type": "string",
+			"default": "Online store"
+		},
+		"labelB": {
+			"type": "string",
+			"default": "Service business"
+		},
+		"beforeLabel": {
+			"type": "string",
+			"default": "Before"
+		},
+		"before": {
+			"type": "string",
+			"default": "33"
+		},
+		"afterLabel": {
+			"type": "string",
+			"default": "After"
+		},
+		"after": {
+			"type": "string",
+			"default": "99"
+		},
+		"caption": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"allowedBlocks": [
+		"sharifu/assessment-item"
+	],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": false,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"editorStyle": "file:./editor.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}
