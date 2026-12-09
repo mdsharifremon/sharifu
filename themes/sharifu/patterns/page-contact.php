@@ -14,12 +14,12 @@
 <p class="is-style-eyebrow">Contact a WordPress developer</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
-<h1 class="wp-block-heading sh-page-hero__title">Need WordPress help? <strong>Tell us what your website is doing.</strong></h1>
+<!-- wp:heading {"level":1,"className":"sh-page-hero__title sh-page-hero__title--one"} -->
+<h1 class="wp-block-heading sh-page-hero__title sh-page-hero__title--one">Need WordPress help? <strong>Talk to us.</strong></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"sh-lead"} -->
-<p class="sh-lead">We tell you what it needs, even if the answer is nothing. Send a link and one line, and we reply within 1 business day. The first <a href="/approach/">website audit</a> is free.</p>
+<p class="sh-lead">Tell us what your website is doing and we tell you what it needs, even if the answer is nothing. Send a link and one line, and we reply within 1 business day. The first <a href="/approach/">website audit</a> is free.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -119,23 +119,29 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:list {"className":"is-style-lines sh-contact__facts"} -->
-<ul class="wp-block-list is-style-lines sh-contact__facts"><!-- wp:list-item -->
-<li><strong>Not sure who?</strong> <a href="mailto:hello@sharifu.com">hello@sharifu.com</a> reaches both of us</li>
+<!-- wp:list {"className":"sh-facts"} -->
+<ul class="wp-block-list sh-facts"><!-- wp:list-item -->
+<li><a href="mailto:hello@sharifu.com">hello@sharifu.com</a> reaches both of us</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Reply:</strong> within 1 business day, even if the answer is that nothing needs doing</li>
+<li>Reply within 1 business day</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Where:</strong> Doha, Qatar. Working with US businesses in writing and on scheduled calls</li>
+<li>Doha, Qatar, working with US businesses</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>How:</strong> start with the form or an email. If a call helps, we book it at a time that suits you</li>
+<li>Calls by appointment, in your US time zone</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
+
+<!-- wp:buttons {"className":"sh-book__wrap"} -->
+<div class="wp-block-buttons sh-book__wrap"><!-- wp:button {"className":"is-style-outline sh-book"} -->
+<div class="wp-block-button is-style-outline sh-book"><a class="wp-block-button__link wp-element-button" href="#book">Book a consultation, 30 min</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
 
 <!-- wp:paragraph {"className":"sh-social__label"} -->
 <p class="sh-social__label">Find us online</p>

@@ -302,7 +302,7 @@
 		// One masked line for the plain part, one for the <strong> part.
 		var strong = $( 'strong', pageTitle );
 		var lead = strong ? pageTitle.innerHTML.slice( 0, pageTitle.innerHTML.indexOf( '<strong' ) ).trim() : pageTitle.innerHTML;
-		var lines = strong ? [ lead, strong.outerHTML ] : [ lead ];
+		var lines = pageTitle.classList.contains( 'sh-page-hero__title--one' ) ? [ pageTitle.innerHTML ] : strong ? [ lead, strong.outerHTML ] : [ lead ];
 		pageTitle.innerHTML = lines.filter( Boolean ).map( function ( l ) { return '<span class="sh-line" aria-hidden="true"><span>' + l + '</span></span>'; } ).join( ' ' );
 		var heroBox = $( '.sh-page-hero__inner', pageHero ) || $( '.sh-prose', pageHero ) || pageHero;
 		var after = $$( ':scope > :not(.sh-page-hero__title)', heroBox ).slice( 0, 6 ).concat( $$( '.sh-tell__card', pageHero ) );
