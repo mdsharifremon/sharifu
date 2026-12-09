@@ -3,7 +3,7 @@
  * Title: Page: Privacy policy
  * Slug: sharifu/page-privacy
  * Categories: sharifu-pages
- * Description: Privacy policy draft. Must be approved by Sharif before it is published.
+ * Description: Privacy policy for sharifu.com.
  * Post Types: page
  * Inserter: yes
  */
@@ -23,63 +23,49 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>This page explains what we collect when you use sharifu.com, why, and what you can ask us to do with it. Sharifu is run by Sharif and Monisha from Doha, Qatar. You can reach us at <a href="mailto:hello@sharifu.com">hello@sharifu.com</a>.</p>
+<p>Sharifu runs sharifu.com. Sharifu is Sharif and Monisha, based in Doha, Qatar. This page says what we collect, why, and how to have it removed. Questions: <a href="mailto:hello@sharifu.com">hello@sharifu.com</a>.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">What we collect</h2>
+<h2 class="wp-block-heading">What you send us</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>When you request an audit or email us, we receive your website address, your name, your email address, what you need help with, and anything else you write. We use it to check your website and reply to you. We do not sell it, and we do not add you to a mailing list.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What is collected automatically</h2>
 <!-- /wp:heading -->
 
 <!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
-<li><strong>What you send us.</strong> When you use the audit form, we receive your website address, what you need help with, your name, your email address, and anything else you choose to write.</li>
+<li><strong>Hosting and security.</strong> Our hosting provider and security software record technical details such as IP address, browser type and pages requested, to keep the site running and block attacks.</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Emails.</strong> If you write to us, we keep the conversation so we can answer you and follow up.</li>
+<li><strong>The form.</strong> Our form software may store your IP address and browser type with your request.</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Visit statistics.</strong> We use Google Analytics to see which pages are visited and how people find the site. It uses cookies and collects data such as pages viewed, device type and approximate location.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><strong>Spam protection.</strong> Our form uses Google reCAPTCHA to tell people from bots. Google receives technical data about your visit for this.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><strong>Security logs.</strong> Our security plugin records IP addresses and requests to block attacks.</li>
+<li><strong>Spam protection.</strong> The form uses Google reCAPTCHA to tell people from bots. Google receives technical details about your visit for this, under its own privacy policy and terms.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Why we use it</h2>
+<h2 class="wp-block-heading">Analytics and cookies</h2>
 <!-- /wp:heading -->
 
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li>To answer your request and do the work you ask for</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>To keep the site safe and working</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>To understand which pages help visitors, so we can improve them</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
 <!-- wp:paragraph -->
-<p>We do not sell your information, and we do not use your details for advertising.</p>
+<p>We use Google Analytics to count visits and see which pages are useful. It may set cookies and process technical details about your visit. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics cookies are switched off. You can also block cookies in your browser.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Who else handles it</h2>
+<h2 class="wp-block-heading">Who handles the data</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Your information is stored on our website hosting (Hostinger) and in our email. Google processes data for Analytics and reCAPTCHA. These services handle data under their own privacy policies.</p>
+<p>Service providers that run this website and our email, including Hostinger, and Google for analytics and spam protection. They may process data outside your country.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -87,29 +73,15 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>We keep form entries and emails for as long as we need them to answer you, do the work and keep our business records. You can ask us to delete them at any time.</p>
+<p>We keep audit requests for as long as we need them to reply and to keep a record of our work with you. Ask us and we will delete them, unless the law requires us to keep something.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
 <h2 class="wp-block-heading">Your choices</h2>
 <!-- /wp:heading -->
 
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li>Ask what we hold about you, and get a copy</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Ask us to correct it or delete it</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Block or delete cookies in your browser settings</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
 <!-- wp:paragraph -->
-<p>Write to <a href="mailto:hello@sharifu.com">hello@sharifu.com</a> and we will reply within 1 business day.</p>
+<p>You can ask to see, correct or delete the personal information we hold about you. Email <a href="mailto:hello@sharifu.com">hello@sharifu.com</a> and we reply within 1 business day.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->

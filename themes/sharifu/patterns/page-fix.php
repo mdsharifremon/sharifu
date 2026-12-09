@@ -10,7 +10,7 @@
 ?>
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
-<p class="is-style-eyebrow">Fix</p>
+<p class="is-style-eyebrow"><a href="/services/">Services</a> / Fix</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->

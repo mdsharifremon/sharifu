@@ -1,0 +1,329 @@
+<?php
+/**
+ * Title: Page: Rebuild or move
+ * Slug: sharifu/page-rebuild
+ * Categories: sharifu-pages
+ * Description: Service page: when a rebuild or a Shopify move makes sense, and when a fix is enough.
+ * Post Types: page
+ * Inserter: yes
+ */
+?>
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-page-hero","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-page-hero"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow"><a href="/services/">Services</a> / Rebuild or move</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1,"className":"sh-page-hero__title"} -->
+<h1 class="wp-block-heading sh-page-hero__title">Most websites do not need a rebuild. <strong>Here is how to tell if yours does.</strong></h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"sh-lead"} -->
+<p class="sh-lead">A rebuild is the most expensive answer, so it should be the last one. We only recommend it when the 5 checks show a fix would cost you more in the long run.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"className":"sh-actions"} -->
+<div class="wp-block-buttons sh-actions"><!-- wp:button {"className":"sh-btn-chat sh-dock-trigger"} -->
+<div class="wp-block-button sh-btn-chat sh-dock-trigger"><a class="wp-block-button__link wp-element-button" href="/contact/">Ask about a build</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/approach/">See the 5 checks</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:paragraph {"className":"sh-assure"} -->
+<p class="sh-assure">A store build or Shopify move starts at $1,500, written before we start.</p>
+<!-- /wp:paragraph --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">A fix is enough if</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Your site works. <strong>It just works badly.</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"sh-lead"} -->
+<p class="sh-lead">These are problems with parts of the site, not the whole thing.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-checks"} -->
+<ul class="wp-block-list is-style-checks"><!-- wp:list-item -->
+<li>It is slow, but the design still fits your business</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A form, the checkout or an update broke something</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Too many plugins piled up over the years</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Google cannot find some pages, or old links are broken</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">A rebuild is the honest answer if</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Fixing it would cost <strong>more than starting again.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-checks"} -->
+<ul class="wp-block-list is-style-checks"><!-- wp:list-item -->
+<li>The theme or page builder is abandoned and blocks every update</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Each fix breaks something else, because the build underneath is unsound</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The site cannot do what the business now needs, like selling online</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>You want to move your store to Shopify and stop looking after servers</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-how","layout":{"type":"constrained"},"anchor":"how"} -->
+<section class="wp-block-group alignfull sh-sec sh-how" id="how"><!-- wp:heading {"className":"sh-how__title"} -->
+<h2 class="wp-block-heading sh-how__title">What a rebuild <strong>looks like.</strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"sh-how__list","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-how__list"><!-- wp:group {"className":"sh-how__step","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-how__step"><!-- wp:paragraph {"className":"sh-how__num"} -->
+<p class="sh-how__num">01</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">We check first.</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The free audit tells us whether a rebuild is really needed. If a fix is enough, we say so.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-how__step","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-how__step"><!-- wp:paragraph {"className":"sh-how__num"} -->
+<p class="sh-how__num">02</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Content first.</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We agree the pages, products and what each page must do before any design.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-how__step","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-how__step"><!-- wp:paragraph {"className":"sh-how__num"} -->
+<p class="sh-how__num">03</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Built light and fast.</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>No page builder weight. Images sized, pages that pass speed tests on phones.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-how__step","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-how__step"><!-- wp:paragraph {"className":"sh-how__num"} -->
+<p class="sh-how__num">04</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Your inquiries protected.</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Old links redirected, forms and orders tested, and the switch done at a quiet time.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">What is included</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">One price. <strong>Written first.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:group {"className":"is-style-card sh-page-offer","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card sh-page-offer"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Store build or Shopify move</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"sh-fits"} -->
+<p class="sh-fits">Fits when you are starting a store, or the current one cannot be saved.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"sh-price","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-price"><!-- wp:paragraph {"className":"sh-price__num"} -->
+<p class="sh-price__num">$1,500</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"sh-price__note"} -->
+<p class="sh-price__note">half to start</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:list {"className":"is-style-checks"} -->
+<ul class="wp-block-list is-style-checks"><!-- wp:list-item -->
+<li>1 store</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Up to 3 page templates</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Up to 50 products</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph {"className":"sh-not"} -->
+<p class="sh-not">Not included: custom apps, copywriting, ad spend.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"sh-offer-note"} -->
+<p class="sh-offer-note">Business website builds and bigger stores get one fixed price in writing after the first look.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"sh-btn-chat sh-dock-trigger"} -->
+<div class="wp-block-button sh-btn-chat sh-dock-trigger"><a class="wp-block-button__link wp-element-button" href="/contact/">Ask about a build</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"is-style-text-link"} -->
+<p class="is-style-text-link">Not sure it needs a rebuild? <a href="/services/fix/">See how a fix works</a>.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"sharifu/case-proof"} /-->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-faq","layout":{"type":"constrained"},"anchor":"faq"} -->
+<section class="wp-block-group alignfull sh-sec sh-faq" id="faq"><!-- wp:group {"className":"sh-faq__inner","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__inner"><!-- wp:group {"className":"sh-faq__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-faq__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Common questions</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":"sh-faq__title"} -->
+<h2 class="wp-block-heading sh-faq__title">Questions about <strong>rebuilds and moves</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:accordion {"autoclose":true} -->
+<div role="group" class="wp-block-accordion"><!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Can you move my WooCommerce store to Shopify?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Yes, when it makes sense. A store move is $1,500 for 1 store, up to 50 products and 3 page templates. Bigger stores get one fixed price in writing after the first look. If your WooCommerce store can be fixed instead, we tell you.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Will I lose my Google rankings?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>We redirect your old links to the new pages and keep page titles and descriptions, so search engines can follow the move. We do not promise rankings.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Will my site go down during the switch?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>We build away from your live site and switch at a quiet time agreed with you. Forms and orders are tested before and after.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Do I own the new site?</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Yes. Your files, logins and content stay yours.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item -->
+
+<!-- wp:accordion-item -->
+<div class="wp-block-accordion-item"><!-- wp:accordion-heading -->
+<h3 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">My site is not on WordPress.</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3>
+<!-- /wp:accordion-heading -->
+
+<!-- wp:accordion-panel -->
+<div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph -->
+<p>Send it anyway. We also build Shopify stores and move stores to it. We will say plainly if your problem is one we should not take on.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:accordion-panel --></div>
+<!-- /wp:accordion-item --></div>
+<!-- /wp:accordion --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"sharifu/start"} /-->

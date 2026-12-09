@@ -63,7 +63,7 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="#services">You have been told you need a whole new website</a> <span>Store build or move</span></li>
+<li><a href="/services/rebuild/">You have been told you need a whole new website</a> <span>Rebuild or move</span></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->

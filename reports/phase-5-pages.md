@@ -25,7 +25,13 @@ Built in the homepage design system: same tokens, sections and GSAP motion.
 ## Copy
 Written in "we", to match the live site. Facts come from the live homepage only. Blueprint titles adapted from "I" to "we".
 
-## Needs Sharif
+## Update after review
+- Sharif: decide the open facts from the site and blueprint, add quarterly care ($250), deploy.
+- Added Rebuild or move page, care plans (monthly $120, quarterly $250), nav and footer to real pages, links between pages, breadcrumb eyebrows on service pages.
+- inc/setup-pages.php creates the pages once after deploy, replaces the old Privacy text (its facts are kept), and turns off the Rank Math redirects from /about/, /contact/, /approach/, /services/ to homepage anchors.
+- Rank Math Article schema removed on pages by filter.
+
+## Was: needs Sharif
 - Privacy policy: check it matches what the site really uses (Google Analytics, reCAPTCHA, Wordfence, Hostinger).
 - About: confirm "Who we are not right for" list.
 - Care: the full monthly task list (blueprint asks for it); page shows only what the price card already says.

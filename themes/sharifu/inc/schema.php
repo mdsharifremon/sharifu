@@ -30,7 +30,14 @@ function sharifu_schema_pages() {
 			'type'  => 'Service',
 			'name'  => 'WordPress speed and monthly care',
 			'desc'  => 'Safe updates, backups, steady speed and problems caught early, for WordPress and WooCommerce sites.',
-			'offer' => array( 'price' => '120', 'desc' => 'Monthly care: 1 website, updates and backups, up to 2 hours of work each month.', 'unit' => 'MON' ),
+			'offer' => array( 'price' => '120', 'desc' => 'Monthly care: 1 website, updates and backups every month, up to 2 hours of work each month.', 'unit' => 'MON' ),
+			'more'  => array( array( 'price' => '250', 'desc' => 'Quarterly care: 1 website, updates and backups every 3 months, up to 2 hours of work each quarter.', 'unit' => 'QAN' ) ),
+		),
+		'services/rebuild' => array(
+			'type'  => 'Service',
+			'name'  => 'Store build or Shopify move',
+			'desc'  => 'A new WooCommerce or Shopify store, or a move to Shopify, when the 5 checks show a fix would cost more in the long run.',
+			'offer' => array( 'price' => '1500', 'desc' => 'Store build or Shopify move: 1 store, up to 3 page templates, up to 50 products.' ),
 		),
 	);
 }
@@ -65,21 +72,26 @@ add_action(
 
 		$pages = sharifu_schema_pages();
 		if ( isset( $pages[ $uri ] ) ) {
-			$s     = $pages[ $uri ];
-			$offer = array(
-				'@type'         => 'Offer',
-				'price'         => $s['offer']['price'],
-				'priceCurrency' => 'USD',
-				'description'   => $s['offer']['desc'],
-			);
-			if ( ! empty( $s['offer']['unit'] ) ) {
-				$offer['priceSpecification'] = array(
-					'@type'         => 'UnitPriceSpecification',
-					'price'         => $s['offer']['price'],
+			$s      = $pages[ $uri ];
+			$offers = array();
+			foreach ( array_merge( array( $s['offer'] ), $s['more'] ?? array() ) as $o ) {
+				$offer = array(
+					'@type'         => 'Offer',
+					'price'         => $o['price'],
 					'priceCurrency' => 'USD',
-					'unitCode'      => $s['offer']['unit'],
+					'description'   => $o['desc'],
 				);
+				if ( ! empty( $o['unit'] ) ) {
+					$offer['priceSpecification'] = array(
+						'@type'         => 'UnitPriceSpecification',
+						'price'         => $o['price'],
+						'priceCurrency' => 'USD',
+						'unitCode'      => $o['unit'],
+					);
+				}
+				$offers[] = $offer;
 			}
+			$offer = 1 === count( $offers ) ? $offers[0] : $offers;
 			$graph[] = array(
 				'@type'       => 'Service',
 				'@id'         => $url . '#service',
@@ -134,4 +146,23 @@ add_action(
 		);
 	},
 	30
+);
+
+/**
+ * Rank Math marks pages as Article by default. Our pages are not articles:
+ * drop that node on pages so WebPage (plus the Service and Person nodes above) describe them.
+ */
+add_filter(
+	'rank_math/json_ld',
+	static function ( $data ) {
+		if ( is_page() && is_array( $data ) ) {
+			foreach ( $data as $key => $node ) {
+				if ( is_array( $node ) && isset( $node['@type'] ) && in_array( $node['@type'], array( 'Article', 'BlogPosting', 'NewsArticle' ), true ) ) {
+					unset( $data[ $key ] );
+				}
+			}
+		}
+		return $data;
+	},
+	99
 );

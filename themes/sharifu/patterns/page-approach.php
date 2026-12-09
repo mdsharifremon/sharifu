@@ -38,6 +38,44 @@
 
 <!-- wp:pattern {"slug":"sharifu/fundamentals"} /-->
 
+<!-- wp:group {"tagName":"section","align":"full","className":"sh-split-sec--tint","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull sh-split-sec--tint"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__head"><!-- wp:paragraph {"className":"is-style-eyebrow"} -->
+<p class="is-style-eyebrow">Where each check leads</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Found a problem? <strong>Here is what fixes it.</strong></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"sh-split__body","layout":{"type":"default"}} -->
+<div class="wp-block-group sh-split__body"><!-- wp:list {"className":"is-style-lines sh-symptoms"} -->
+<ul class="wp-block-list is-style-lines sh-symptoms"><!-- wp:list-item -->
+<li><a href="/services/fix/">Reliability: forms, checkout and errors</a> <span>Fix</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/fix/">Conversion and trust: what stops a visitor buying or asking</a> <span>Fix</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/care/">Speed and SEO: slow pages, indexing, redirects</a> <span>Speed and care</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/care/">Compliance and risk: updates, security, backups</a> <span>Speed and care</span></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/services/rebuild/">When fixing costs more than starting again</a> <span>Rebuild or move</span></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
 <!-- wp:group {"tagName":"section","align":"full","className":"sh-sec sh-split-sec","layout":{"type":"constrained"}} -->
 <section class="wp-block-group alignfull sh-sec sh-split-sec"><!-- wp:group {"className":"sh-split","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-split"><!-- wp:group {"className":"sh-split__head","layout":{"type":"default"}} -->

@@ -53,6 +53,10 @@
 
 <!-- wp:paragraph -->
 <p>The business comes first, then its visitors, then the technology. If your site is fine, we say so.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-style-text-link"} -->
+<p class="is-style-text-link"><a href="/approach/">See the 5 checks we run on every site</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>

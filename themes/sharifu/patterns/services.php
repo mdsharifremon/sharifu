@@ -143,6 +143,10 @@
 
 <!-- wp:list-item -->
 <li>Up to 2 hours of work each month</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Or every 3 months: $250</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 

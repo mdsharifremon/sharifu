@@ -148,3 +148,4 @@ add_action(
 );
 
 require_once __DIR__ . '/inc/schema.php';
+require_once __DIR__ . '/inc/setup-pages.php';
