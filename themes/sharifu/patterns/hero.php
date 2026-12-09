@@ -12,7 +12,7 @@
 <div class="wp-block-columns are-vertically-aligned-center sh-hero__grid"><!-- wp:column {"verticalAlignment":"center","width":"54.5%","className":"sh-hero__text"} -->
 <div class="wp-block-column is-vertically-aligned-center sh-hero__text" style="flex-basis:54.5%"><!-- wp:group {"className":"sh-hero__tag","layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group sh-hero__tag"><!-- wp:image {"width":"44px","height":"44px","sizeSlug":"full","linkDestination":"none","className":"sh-hero__icon"} -->
-<figure class="wp-block-image size-full is-resized sh-hero__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/diagnose.svg' ) ); ?>" alt="" style="width:44px;height:44px"/></figure>
+<figure class="wp-block-image size-full is-resized sh-hero__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/diagnose.svg' ) ); ?>" alt="Website diagnosis icon" style="width:44px;height:44px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"className":"is-style-eyebrow"} -->

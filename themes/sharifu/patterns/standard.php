@@ -25,7 +25,7 @@
 <!-- wp:group {"className":"sh-std__list","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-std__list"><!-- wp:group {"className":"sh-std__row","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-std__row"><!-- wp:image {"width":"48px","height":"48px","sizeSlug":"full","linkDestination":"none","className":"sh-std__icon"} -->
-<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/search.svg' ) ); ?>" alt="" style="width:48px;height:48px"/></figure>
+<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/search.svg' ) ); ?>" alt="Magnifying glass icon" style="width:48px;height:48px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"textColor":"white"} -->
@@ -39,7 +39,7 @@
 
 <!-- wp:group {"className":"sh-std__row","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-std__row"><!-- wp:image {"width":"48px","height":"48px","sizeSlug":"full","linkDestination":"none","className":"sh-std__icon"} -->
-<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/check.svg' ) ); ?>" alt="" style="width:48px;height:48px"/></figure>
+<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/check.svg' ) ); ?>" alt="Checkmark icon" style="width:48px;height:48px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"textColor":"white"} -->
@@ -53,7 +53,7 @@
 
 <!-- wp:group {"className":"sh-std__row","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-std__row"><!-- wp:image {"width":"48px","height":"48px","sizeSlug":"full","linkDestination":"none","className":"sh-std__icon"} -->
-<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/chat.svg' ) ); ?>" alt="" style="width:48px;height:48px"/></figure>
+<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/chat.svg' ) ); ?>" alt="Speech bubble icon" style="width:48px;height:48px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"textColor":"white"} -->
@@ -67,7 +67,7 @@
 
 <!-- wp:group {"className":"sh-std__row","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-std__row"><!-- wp:image {"width":"48px","height":"48px","sizeSlug":"full","linkDestination":"none","className":"sh-std__icon"} -->
-<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/shield.svg' ) ); ?>" alt="" style="width:48px;height:48px"/></figure>
+<figure class="wp-block-image size-full is-resized sh-std__icon"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/shield.svg' ) ); ?>" alt="Shield icon" style="width:48px;height:48px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"textColor":"white"} -->
